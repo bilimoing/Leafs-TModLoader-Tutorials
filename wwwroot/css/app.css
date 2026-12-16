@@ -9,13 +9,6 @@
     --footer-height: 58px;
     --panel-texture: url('../images/terraria/UI/Panel_Default.png');
     --slot: url('../images/terraria/Inventory_Back.png');
-    --celestial: url('../images/terraria/Sun.png');
-    --celestial-sprite-size: 100% auto;
-}
-html[data-theme='dark'] {
-    --sky: #161d3e;
-    --celestial: url('../images/terraria/Moon_0.png');
-    --celestial-sprite-size: 100% 800%;
 }
 * { box-sizing: border-box; }
 html { scroll-padding: calc(var(--measured-header-height, var(--header-height)) + 20px) 0 var(--measured-footer-height, var(--footer-height)); }
@@ -35,14 +28,10 @@ h1 { line-height: 1.25; overflow-wrap: anywhere; }
     border: 4px solid transparent;
     border-image: var(--panel-texture) 12 fill / 10px stretch;
 }
-.site-header, .site-footer, .reader-directory, .image-viewer, .article-column {
-    --panel-texture: url('../images/terraria/UI/Panel_Hover.png');
-}
 button, .primary-button, .secondary-button, .site-header nav a { color: var(--text); padding: 3px 9px; }
 .site-header nav a { font-weight: 700; text-shadow: 1px 2px #000; }
 :is(button, .primary-button, .secondary-button, .article-pagination a):hover,
 [data-music-toggle][aria-pressed='true'] {
-    --panel-texture: url('../images/terraria/UI/Panel_Hover.png');
     color: var(--gold);
 }
 .sprite, .item-slot img { image-rendering: pixelated; object-fit: contain; }
@@ -57,11 +46,13 @@ button, .primary-button, .secondary-button, .site-header nav a { color: var(--te
 }
 .brand { display: flex; align-items: center; gap: 9px; font-size: clamp(14px, 1.5vw, 20px); font-weight: 700; line-height: 1.25; }
 .site-header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
-.site-header nav a, .theme-toggle, .hero-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; }
-.site-header nav a, .theme-toggle { font-size: 13px; }
-.theme-sprite { width: 17px; height: 17px; background: var(--celestial) no-repeat top / var(--celestial-sprite-size); image-rendering: pixelated; }
+.site-header nav a, .music-toggle, .hero-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; }
+.site-header nav a, .music-toggle { font-size: 13px; }
+/* LinkButtonsInitializer uses frame (7, 0), and (7, 1) on hover; each cell has a 1px gutter. */
+.title-link-icon { width: 29px; height: 25px; background: url('../images/terraria/UI/tModLoaderTitleLinkButtons.png') -210px 0 no-repeat; image-rendering: pixelated; }
+.title-link:is(:hover,:focus-visible) .title-link-icon { background-position-y: -26px; }
 .header-search { display: flex; gap: 3px; align-items: center; flex: 1; min-width: 130px; max-width: 340px; }
-.search-box { --panel-texture: url('../images/terraria/UI/Panel_Search.png'); flex: 1; min-width: 0; display: flex; align-items: center; padding: 1px 4px; }
+.search-box { flex: 1; min-width: 0; display: flex; align-items: center; padding: 1px 4px; }
 .search-box input { width: 100%; min-width: 0; padding: 4px; color: white; background: transparent; border: 0; }
 .search-box input::placeholder { color: #a4a4a4; opacity: 1; }
 .search-box input::-webkit-search-cancel-button { display: none; }
@@ -126,7 +117,7 @@ button, .primary-button, .secondary-button, .site-header nav a { color: var(--te
 .markdown a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
 .markdown img { max-width: 100%; height: auto; vertical-align: middle; cursor: zoom-in; }
 .markdown img.image-failed { padding: 8px; border: 1px dashed var(--line); cursor: auto; }
-.markdown blockquote, .reading-help { margin: 18px 0; padding: 10px 15px; border-left: 3px solid var(--gold); background: #232853; }
+.markdown blockquote, .reading-help { margin: 18px 0; padding: 10px 15px; border-left: 3px solid var(--gold); background: #232853b8; }
 .markdown blockquote p:last-child { margin-bottom: 0; }
 .markdown code { font: .9em Consolas, 'Cascadia Code', monospace; background: #232853; padding: .15em .3em; }
 .markdown pre { position: relative; padding: 42px 14px 14px; overflow: auto; background: #131a31; color: #eef1fc; line-height: 1.6; tab-size: 4; }
@@ -178,7 +169,7 @@ button, .primary-button, .secondary-button, .site-header nav a { color: var(--te
     .brand { justify-self: center; }
     .brand .item-slot { width: 35px; height: 35px; }
     .site-header nav { justify-content: center; gap: 2px; }
-    .site-header nav a, .theme-toggle { font-size: 12px; padding: 1px 4px; }
+    .site-header nav a, .music-toggle { font-size: 12px; padding: 1px 4px; }
     .site-header nav a .sprite, .site-footer > span:first-child { display: none; }
     .hero h1 br, .hero p br { display: none; }
 }

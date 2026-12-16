@@ -1,10 +1,19 @@
-/* The canvas is decorative and never intercepts navigation, scrolling or clicks. */
+﻿/* Keep the menu decorative. The static forest also covers failed or lost WebGL. */
 .title-menu-backdrop {
     position: fixed;
     inset: 0;
     overflow: hidden;
     pointer-events: none;
-    background: linear-gradient(#315f9a, #8aadd0 65%, #253f46);
+    background: linear-gradient(#352bf3, #84aaf8);
+}
+
+.title-menu-backdrop::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url('../images/title-menu/Background_11.png') repeat-x center bottom / auto 35%,
+        url('../images/title-menu/Background_7.png') repeat-x center bottom / auto 69%;
+    image-rendering: pixelated;
 }
 
 .title-menu-backdrop canvas {
@@ -13,11 +22,11 @@
     display: block;
     width: 100%;
     height: 100%;
-    image-rendering: pixelated;
+    visibility: hidden;
 }
 
-html[data-theme='dark'] .title-menu-backdrop {
-    filter: brightness(.72) saturate(.83);
+.title-menu-backdrop canvas.is-rendered {
+    visibility: visible;
 }
 
 .title-menu-sr-only {
@@ -28,4 +37,3 @@ html[data-theme='dark'] .title-menu-backdrop {
     clip-path: inset(50%);
     white-space: nowrap;
 }
-

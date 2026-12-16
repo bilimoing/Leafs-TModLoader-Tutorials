@@ -1,11 +1,10 @@
 (() => {
   const mounts = new WeakMap();
-  const theme = () => document.documentElement.dataset.theme === 'dark' ? 'github-dark' : 'github-light';
   window.tutorialComments = {
     mount(host, article) {
       if (!host) return;
       this.unmount(host);
-      const state = { visibility: null, theme: null };
+      const state = { visibility: null };
       mounts.set(host, state);
       const load = () => {
         state.visibility?.disconnect();
@@ -14,13 +13,9 @@
         script.src = 'https://utteranc.es/client.js';
         script.setAttribute('repo', 'bilimoing/Leafs-TModLoader-Tutorials');
         script.setAttribute('issue-term', '教程留言：' + article);
-        script.setAttribute('theme', theme());
+        script.setAttribute('theme', 'github-dark');
         script.crossOrigin = 'anonymous';
         script.async = true;
-        state.theme = new MutationObserver(() => {
-          host.querySelector('iframe')?.contentWindow?.postMessage({ type: 'set-theme', theme: theme() }, 'https://utteranc.es');
-        });
-        state.theme.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
         host.replaceChildren(script);
       };
       if ('IntersectionObserver' in window) {
@@ -34,7 +29,6 @@
       if (!host) return;
       const state = mounts.get(host);
       state?.visibility?.disconnect();
-      state?.theme?.disconnect();
       mounts.delete(host);
       host.replaceChildren();
     }

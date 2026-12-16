@@ -37,7 +37,7 @@
     });
     audio.addEventListener('error', reportFailure);
 
-    // The Blazor footer can mount or be replaced after this script has run.
+    // The Blazor navigation can mount or be replaced after this script has run.
     const app = document.getElementById('app');
     if (app) {
         new MutationObserver(records => {

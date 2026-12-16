@@ -32,11 +32,30 @@ app.whenReady().then(() => {
         const menu = document.querySelector('.home-menu').getBoundingClientRect();
         const footer = document.querySelector('.site-footer');
         return Math.abs((menu.left + menu.right - document.documentElement.clientWidth) / 2) < 2 &&
-          getComputedStyle(footer).position === 'fixed';
+          getComputedStyle(footer).position === 'fixed' &&
+          Boolean(document.querySelector('.site-header nav [data-music-toggle]')) &&
+          !document.querySelector('.theme-toggle') &&
+          document.querySelector('.brand img')?.src.endsWith('/Item_5574.png');
       })()`);
-      if (!layout) throw new Error('教程首页未居中或底栏未固定');
+      if (!layout) throw new Error('首页布局或顶部导航配置错误');
+      const sceneReady = await win.webContents.executeJavaScript(`
+        (() => {
+          const canvas = document.querySelector('#title-menu-scene');
+          return Boolean(canvas?.classList.contains('is-rendered') ||
+            (canvas && getComputedStyle(canvas.parentElement, '::before').backgroundImage.includes('Background_11.png')));
+        })()
+      `);
+      if (!sceneReady) throw new Error('主菜单背景画布未初始化');
+      const homeTexture = await win.webContents.executeJavaScript("getComputedStyle(document.querySelector('.hero')).borderImageSource");
       await win.webContents.executeJavaScript("document.querySelector('a[href=\"?article=教程前言\"]').click()");
       await poll(true);
+      const articleTextures = await win.webContents.executeJavaScript(`
+        ['.article-column', '.reader-directory', '.site-footer'].map(selector =>
+          getComputedStyle(document.querySelector(selector)).borderImageSource)
+      `);
+      if (homeTexture === 'none' || articleTextures.some(texture => texture !== homeTexture)) {
+        throw new Error('阅读区、目录和底栏未共用首页半透明面板');
+      }
       console.log('浏览器首页启动与教程切换通过');
       win.destroy(); server.close(); app.exit(0);
     } catch (error) { console.error(error); win.destroy(); server.close(); app.exit(1); }

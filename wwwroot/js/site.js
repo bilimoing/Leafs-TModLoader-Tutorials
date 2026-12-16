@@ -1,16 +1,11 @@
 (() => {
   const root = document.documentElement;
-  const key = 'tutorial-theme';
-  let saved;
-  try { saved = localStorage.getItem(key); } catch {}
-  root.dataset.theme = ['light', 'dark'].includes(saved) ? saved
-    : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-
+  function measureChrome(target) {
+    const part = target.matches('.site-header') ? 'header' : 'footer';
+    root.style.setProperty(`--measured-${part}-height`, `${target.offsetHeight}px`);
+  }
   const chromeObserver = new ResizeObserver(entries => {
-    for (const { target } of entries) {
-      const part = target.matches('.site-header') ? 'header' : 'footer';
-      root.style.setProperty(`--measured-${part}-height`, `${target.offsetHeight}px`);
-    }
+    for (const { target } of entries) measureChrome(target);
   });
 
   function addCopyButton(pre) {
@@ -46,7 +41,10 @@
   window.tutorialSite = {
     observeChrome() {
       chromeObserver.disconnect();
-      document.querySelectorAll('.site-header, .site-footer').forEach(el => chromeObserver.observe(el));
+      document.querySelectorAll('.site-header, .site-footer').forEach(el => {
+        measureChrome(el);
+        chromeObserver.observe(el);
+      });
     },
     scrollToHeading(id) {
       const target = document.getElementById(id);
@@ -55,10 +53,6 @@
       return true;
     },
     isMobile() { return matchMedia('(max-width: 800px)').matches; },
-    toggleTheme() {
-      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-      try { localStorage.setItem(key, root.dataset.theme); } catch {}
-    },
     enhance() {
       window.tutorialHighlight?.();
       document.querySelectorAll('.markdown pre').forEach(addCopyButton);
