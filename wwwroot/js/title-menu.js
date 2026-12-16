@@ -33,36 +33,65 @@
     const vertexText = `
         attribute vec2 aPosition, aUv;
         attribute vec4 aTint;
-        attribute vec2 aEffect;
-        uniform vec2 uViewport;
-        varying vec2 vUv, vPosition, vEffect;
-        varying vec4 vTint;
+        attribute vec2 aEffect, aCloudUv, aCloudCenter;
+        attribute vec4 aCloudRect;
+        uniform vec2 uViewport, uOrigin;
+        varying vec2 vUv, vPosition, vEffect, vCloudUv, vCloudCenter;
+        varying vec4 vTint, vCloudRect;
         void main() {
-            gl_Position = vec4(aPosition / uViewport * vec2(2.0, -2.0) + vec2(-1.0, 1.0), 0.0, 1.0);
+            gl_Position = vec4((aPosition - uOrigin) / uViewport * vec2(2.0, -2.0) + vec2(-1.0, 1.0), 0.0, 1.0);
             vPosition = aPosition;
             vUv = aUv;
             vTint = aTint;
             vEffect = aEffect;
+            vCloudUv = aCloudUv;
+            vCloudCenter = aCloudCenter;
+            vCloudRect = aCloudRect;
         }`;
     const fragmentText = `
         precision highp float;
-        uniform sampler2D uAtlas;
+        uniform sampler2D uAtlas, uMask, uVisibility;
         uniform vec2 uBody;
         uniform vec3 uLight;
-        uniform float uLightRadius;
-        varying vec2 vUv, vPosition, vEffect;
-        varying vec4 vTint;
+        uniform float uSceneScale;
+        varying vec2 vUv, vPosition, vEffect, vCloudUv, vCloudCenter;
+        varying vec4 vTint, vCloudRect;
+        vec4 sampleCloud(vec2 uv) {
+            vec2 pixel = clamp(uv * vCloudRect.zw, vec2(0.5), vCloudRect.zw - 0.5);
+            return texture2D(uAtlas, (vCloudRect.xy + pixel) / vec2(2080.0, 1404.0));
+        }
+        vec2 unit(vec2 v) { return v / max(length(v), 0.00001); }
         void main() {
-            vec4 texel = texture2D(uAtlas, vUv);
-            vec4 pixel = texel * vTint;
-            // Browser equivalent of NextHorizonRenderer's HorizonClouds pass:
-            // cloud tint plus a bounded local glow using the same light inputs.
-            if (vEffect.x > 0.0) {
-                vec2 d = (vPosition - uBody) / uLightRadius;
-                float glow = max(0.0, 1.0 - dot(d, d));
-                pixel.rgb = mix(pixel.rgb, texel.rgb * uLight * vTint.a, glow * glow * vEffect.x);
+            if (vEffect.x < -1.5) {
+                gl_FragColor = vec4(0.0, 0.0, 0.0, 1.0 - texture2D(uMask, vCloudUv).a);
+                return;
             }
-            gl_FragColor = pixel * vEffect.y;
+            if (vEffect.x < 0.0) {
+                gl_FragColor = texture2D(uAtlas, vUv) * vTint * texture2D(uVisibility, vec2(0.5)).a;
+                return;
+            }
+            if (vEffect.x == 0.0) {
+                gl_FragColor = texture2D(uAtlas, vUv) * vTint * vEffect.y;
+                return;
+            }
+            // Terraria 1.4.6.2 PixelShader.xnb: HorizonClouds ps_2_0 (object 0x3E).
+            vec4 tint = vTint * vEffect.y;
+            vec2 uv = vCloudUv;
+            vec4 texel = sampleCloud(uv);
+            float alphaSum = sampleCloud(uv + vec2(0.0, -0.035)).a
+                + sampleCloud(uv + vec2(0.0, 0.14)).a
+                + sampleCloud(uv + vec2(-0.035, 0.0)).a
+                + sampleCloud(uv + vec2(0.035, 0.0)).a + texel.a;
+            float edge = max(1.0 - clamp((texel.r - 0.62) * 4.0, 0.0, 1.0), 1.0 - 0.2 * alphaSum);
+            vec2 toLight = (uBody - vPosition) / uSceneScale;
+            float d = length(toLight);
+            float near = d / 60.0;
+            float lightDot = max(dot(unit(vPosition - vCloudCenter), unit(toLight)), 1.0 - near * near);
+            float k = lightDot * length(uv * 2.0 - 1.0);
+            float falloff = max(0.3, 1.3 - d / 1800.0);
+            float blend = clamp((k - 0.3 + 0.6 * edge - max(0.0, 1.0 - d * 0.02)
+                + clamp(k - 0.05, 0.0, 1.0) * edge) * vEffect.x * falloff * falloff * falloff, 0.0, 1.0);
+            gl_FragColor = mix(texel * tint, texel.a * tint.a * mix(tint, vec4(uLight, 1.0), 0.5), blend);
         }`;
     let seed = 123456789;
     function random() {
@@ -78,10 +107,10 @@
     let time = stillTime, previous = null, raf = 0, dirty = true, gpu;
     let width = 0, height = 0, scale = 1;
     // 4 vertices per quad, reused indexed triangles and one upload/draw per frame.
-    const maxQuads = 512, stride = 10;
+    const maxQuads = 512, stride = 18;
     const vertices = new Float32Array(maxQuads * 4 * stride);
     let quads = 0;
-    function quad(rect, x, y, w, h, tint, { angle = 0, glow = 0, opacity = 1, flip = false, row = 0 } = {}) {
+    function quad(rect, x, y, w, h, tint, { angle = 0, glow = 0, opacity = 1, flip = false, row = 0, atlas = null } = {}) {
         if (quads >= maxQuads || opacity <= 0) return;
         const sin = Math.sin(angle), cos = Math.cos(angle);
         const [u, v, tw, th] = rect;
@@ -93,11 +122,16 @@
             const dx = (right - .5) * w, dy = (bottom - .5) * h;
             vertices[offset++] = cx + dx * cos - dy * sin;
             vertices[offset++] = cy + dx * sin + dy * cos;
-            vertices[offset++] = (u + (flip ? 1 - right : right) * tw) / 2080;
-            vertices[offset++] = (v + row * th + bottom * th) / 1404;
+            vertices[offset++] = (u + (flip ? 1 - right : right) * tw) / (atlas?.[0] ?? 2080);
+            vertices[offset++] = (v + row * th + bottom * th) / (atlas?.[1] ?? 1404);
             vertices[offset++] = tint[0]; vertices[offset++] = tint[1];
             vertices[offset++] = tint[2]; vertices[offset++] = tint[3];
             vertices[offset++] = glow; vertices[offset++] = opacity;
+            vertices[offset++] = flip ? 1 - right : right;
+            vertices[offset++] = bottom;
+            vertices[offset++] = cx; vertices[offset++] = cy;
+            vertices[offset++] = u; vertices[offset++] = v + row * th;
+            vertices[offset++] = tw; vertices[offset++] = th;
         }
     }
     function centered(rect, x, y, size, tint, effect) {
@@ -190,24 +224,123 @@
                 centered(flare2, bx, by, 2 * scale, add, { opacity: rise * celestial * .1 });
             }
         } else centered(moon, bx, by, size, body, { angle, row: moonPhase });
+        const maskStart = quads;
         drawClouds(0, elapsed, tint, cloudGlow);
         drawLayer(0, elapsed, tint);
         drawClouds(1, elapsed, tint, cloudGlow);
         drawLayer(1, elapsed, tint);
         drawClouds(2, elapsed, tint, cloudGlow);
         for (let i = 2; i < forest.length; i++) drawLayer(i, elapsed, tint);
+        const maskEnd = quads;
         if (weight) {
             const color = rise ? rgb(17, 35, 67) : rgb(67, 80, 117);
             quad(haze, 0, rectY, width, height + bleed, color, { opacity: weight * .6, flip: !!rise });
         }
         gl.uniform2f(gpu.viewport, width, height);
+        gl.uniform2f(gpu.origin, 0, 0);
         gl.uniform2f(gpu.body, bx, by);
-        gl.uniform3f(gpu.light, body[0], body[1], body[2]);
-        gl.uniform1f(gpu.lightRadius, Math.max(270 * scale, width * .24));
+        // HorizonHelper.GetCelestialBodyColors, clear menu with the default moon type.
+        const moonStrength = Math.abs(4 - moonPhase) / 4;
+        const cloudLight = day ? rgb(255, 246, 204) : rgb(230 * moonStrength, 235 * moonStrength, 255 * moonStrength);
+        gl.uniform3f(gpu.light, cloudLight[0], cloudLight[1], cloudLight[2]);
+        gl.uniform1f(gpu.sceneScale, scale);
         gl.bufferSubData(gl.ARRAY_BUFFER, 0, vertices.subarray(0, quads * 4 * stride));
         gl.drawElements(gl.TRIANGLES, quads * 6, gl.UNSIGNED_SHORT, 0);
+        if (gpu.lens) drawLens(maskStart, maskEnd, bx, by, rise, set, celestial);
         canvas.classList.add('is-rendered');
     }
+    const lensAtlasSize = [2056, 2056];
+    const sharp = [2, 1030, 1024, 1024], blurry = [1030, 1030, 512, 512];
+    const bokeh = [2, 2, 1024, 1024], spectra = [1030, 2, 1024, 1024];
+    function initLens(program) {
+        if (gl.getParameter(gl.MAX_TEXTURE_SIZE) < lensAtlasSize[0]) return;
+        const target = (unit, size, mipmap) => {
+            const texture = gl.createTexture();
+            gl.activeTexture(gl.TEXTURE0 + unit);
+            gl.bindTexture(gl.TEXTURE_2D, texture);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, mipmap ? gl.LINEAR_MIPMAP_LINEAR : gl.LINEAR);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+            gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+            if (size) gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, size, size, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+            else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, lensImage);
+            if (!size) return texture;
+            const fb = gl.createFramebuffer();
+            gl.bindFramebuffer(gl.FRAMEBUFFER, fb);
+            gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, texture, 0);
+            const ok = gl.checkFramebufferStatus(gl.FRAMEBUFFER) === gl.FRAMEBUFFER_COMPLETE;
+            gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+            return { texture, fb, ok };
+        };
+        const atlas = target(3, 0, false), mask = target(1, 64, true), visibility = target(2, 1, false);
+        gl.activeTexture(gl.TEXTURE0);
+        if (!mask.ok || !visibility.ok || gl.getError() !== gl.NO_ERROR) return;
+        gl.uniform1i(gl.getUniformLocation(program, 'uMask'), 1);
+        gl.uniform1i(gl.getUniformLocation(program, 'uVisibility'), 2);
+        gpu.lens = { atlas, mask, visibility };
+    }
+
+    // HorizonHelper samples a 128px square into 64x64 then resolves inverse alpha.
+    // The gameplay capture contains the occluding cloud/landscape layers, not the sky.
+    function drawLens(maskStart, maskEnd, bx, by, rise, set, celestial) {
+        const sunrise = (rise * celestial) ** 3, sunset = (set * celestial) ** 3;
+        if (Math.max(sunrise, sunset) <= .01) return;
+        const { atlas, mask, visibility } = gpu.lens;
+        const side = 128 * scale;
+        // Avoid framebuffer/input feedback even on drivers that validate all samplers.
+        gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, gpu.texture);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, mask.fb);
+        gl.viewport(0, 0, 64, 64);
+        gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+        gl.uniform2f(gpu.viewport, side, side);
+        gl.uniform2f(gpu.origin, bx - side / 2, by - side / 2);
+        gl.drawElements(gl.TRIANGLES, (maskEnd - maskStart) * 6, gl.UNSIGNED_SHORT, maskStart * 12);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, mask.texture); gl.generateMipmap(gl.TEXTURE_2D);
+        gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, gpu.texture);
+        gl.activeTexture(gl.TEXTURE0);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, visibility.fb);
+        gl.viewport(0, 0, 1, 1);
+        gl.uniform2f(gpu.viewport, 1, 1); gl.uniform2f(gpu.origin, 0, 0);
+        quads = 0;
+        quad(white, 0, 0, 1, 1, neutral, { glow: -2 });
+        gl.disable(gl.BLEND);
+        gl.bufferSubData(gl.ARRAY_BUFFER, 0, vertices.subarray(0, 4 * stride));
+        gl.drawElements(gl.TRIANGLES, 6, gl.UNSIGNED_SHORT, 0);
+        gl.enable(gl.BLEND);
+        gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+        gl.activeTexture(gl.TEXTURE2); gl.bindTexture(gl.TEXTURE_2D, visibility.texture);
+        gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, atlas);
+        gl.viewport(0, 0, canvas.width, canvas.height);
+        gl.uniform2f(gpu.viewport, width, height);
+        quads = 0;
+        const dx = width / 2 - bx, dy = height / 2 - by;
+        const angle = Math.atan2(dy, dx);
+        function series(rect, count, distance, step, size, resize, color, fade, dim, intensity, rotation = 0) {
+            for (let i = 0; i < count; i++) {
+                const u = 2 * (distance + step * i);
+                const tint = color.map(c => Math.floor(Math.floor(Math.floor(c * dim) * (1 + fade * i)) * intensity) / 255);
+                centered(rect, bx + dx * u, by + dy * u, (size + resize * i) * scale,
+                    [...tint, 0], { angle: angle + rotation, glow: -1, atlas: lensAtlasSize });
+            }
+        }
+        for (const [morning, intensity] of [[true, sunrise], [false, sunset]]) {
+            if (intensity <= .01) continue;
+            const color = morning ? [0, 32, 43] : [43, 32, 0];
+            series(morning ? sharp : blurry, 3, .33, .05, .3, -.04, color, -.125, 120 / 255, intensity);
+            series(sharp, 3, .03, .05, .3, .04, color, -.125, 120 / 255, intensity);
+            series(blurry, 1, .41, 0, .3, 0, morning ? [65, 0, 255] : [255, 0, 65], 0, 30 / 255, intensity);
+            series(bokeh, 1, morning ? .525 : .475, 0, .3, 0, [255, 255, 255], 0, 8 / 51, intensity, morning ? .01 : 0);
+            series(bokeh, 6, .225, .04, .24, -.04, [255, 255, 255], 0, 4 / 51, intensity);
+            series(blurry, 1, .6, 0, 1, 0, morning ? [0, 157, 255] : [255, 157, 0], 0, 8 / 51, intensity);
+            series(spectra, 1, .65, 0, morning ? .38 : .4, 0, [255, 255, 255], 0, 2 / 51, intensity, Math.PI);
+        }
+        gl.bufferSubData(gl.ARRAY_BUFFER, 0, vertices.subarray(0, quads * 4 * stride));
+        gl.drawElements(gl.TRIANGLES, quads * 6, gl.UNSIGNED_SHORT, 0);
+        gl.bindTexture(gl.TEXTURE_2D, gpu.texture);
+    }
+
     function init() {
         if (!image.naturalWidth || gl.isContextLost() || gl.getParameter(gl.MAX_TEXTURE_SIZE) < image.naturalWidth) return;
         const program = gl.createProgram();
@@ -231,7 +364,7 @@
         gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
         gl.bufferData(gl.ARRAY_BUFFER, vertices.byteLength, gl.DYNAMIC_DRAW);
         let offset = 0;
-        for (const [name, size] of [['aPosition', 2], ['aUv', 2], ['aTint', 4], ['aEffect', 2]]) {
+        for (const [name, size] of [['aPosition', 2], ['aUv', 2], ['aTint', 4], ['aEffect', 2], ['aCloudUv', 2], ['aCloudCenter', 2], ['aCloudRect', 4]]) {
             const index = gl.getAttribLocation(program, name);
             gl.enableVertexAttribArray(index);
             gl.vertexAttribPointer(index, size, gl.FLOAT, false, stride * 4, offset * 4);
@@ -246,8 +379,9 @@
         gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, indices, gl.STATIC_DRAW);
         gl.enable(gl.BLEND);
         gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
-        gpu = { viewport: gl.getUniformLocation(program, 'uViewport'), body: gl.getUniformLocation(program, 'uBody'),
-            light: gl.getUniformLocation(program, 'uLight'), lightRadius: gl.getUniformLocation(program, 'uLightRadius') };
+        gpu = { texture, viewport: gl.getUniformLocation(program, 'uViewport'), body: gl.getUniformLocation(program, 'uBody'), origin: gl.getUniformLocation(program, 'uOrigin'),
+            light: gl.getUniformLocation(program, 'uLight'), sceneScale: gl.getUniformLocation(program, 'uSceneScale') };
+        if (lensImage.complete && lensImage.naturalWidth) initLens(program);
         dirty = true;
         start();
     }
@@ -292,6 +426,9 @@
     window.addEventListener('resize', requestResize);
     document.addEventListener('visibilitychange', restart);
     motion.addEventListener('change', restart);
+    const lensImage = new Image();
+    lensImage.onload = () => { if (gpu && !gpu.lens) { initLens(gl.getParameter(gl.CURRENT_PROGRAM)); start(); } };
+    lensImage.src = new URL('images/title-menu/lens-atlas.png', document.baseURI).href;
     const image = new Image();
     image.onload = init;
     image.src = new URL('images/title-menu/scene-atlas.png', document.baseURI).href;
