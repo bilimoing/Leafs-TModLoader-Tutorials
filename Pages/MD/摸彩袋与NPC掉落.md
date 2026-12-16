@@ -555,7 +555,7 @@ new LeadingConditionRule(new Conditions.TenthAnniversaryIsNotUp()).OnSuccess(Ite
 
 这里可以画出一个简单的流程图：
 
-![图片](images/tutorials/358df6cab9fe78fea4120276.png)
+![图片](images/tutorials/loot-bags-and-npc-drops/01.png)
 
 可见，这里首先构造了一个 `LeadingConditionRule`，其条件为 `Conditions.TenthAnniversaryIsNotUp`，因此我们可以通过以下代码匹配到这条规则：
 
@@ -889,11 +889,11 @@ public ItemDropAttemptResult TryDroppingItem(DropAttemptInfo info, ItemDropRuleR
 
 在键位中绑定一个快捷键
 
-![图片](images/tutorials/ab7df47f8e0713d15dfb0b7e.png)
+![图片](images/tutorials/loot-bags-and-npc-drops/02.png)
 
 随后，在游戏中将鼠标指针移动到摸彩袋物品上，点击快捷键即可查看掉落明细，展示方式和图鉴一致
 
-![图片](images/tutorials/aa2bbc1b3784fd4472c3cb4e.png)
+![图片](images/tutorials/loot-bags-and-npc-drops/03.png)
 
 在模组配置中还可以将“**一次击杀即可完全解锁图鉴**”功能打开，这样只要击杀一次怪物，就可以完全解锁掉落明细了。
 
@@ -903,7 +903,7 @@ public ItemDropAttemptResult TryDroppingItem(DropAttemptInfo info, ItemDropRuleR
 
 这是创意工坊上的一个前置库类型的模组，提供了很多简便的**修改&amp;移除掉落**方法，功能可以说十分强大，这里是[它的Wiki](https://github.com/Garnet-Yeates/LootLib/wiki)
 
-![图片](images/tutorials/cd1fecb0886a78943fe46923.png)
+![图片](images/tutorials/loot-bags-and-npc-drops/04.png)
 
 它的功能有多强大呢？这么说吧，上面我们为了匹配到混沌精掉落混沌传送杖，写了这么多的匹配代码，到它这只需要这么几行：
 

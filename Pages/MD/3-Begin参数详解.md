@@ -66,7 +66,7 @@ $A=({{B}_{{{A}_{s}}}}\cdot {{A}_{s}}){{\odot }_{A}}({{B}_{Ad}}\cdot {{A}_{d}})$
 
 可选的值如下(金山文档这边公式不是很好用所以主播直接截图了)
 
-![图片](images/tutorials/d2c5fe4bdade575f9506d0f2.png)
+![图片](images/tutorials/spritebatch-begin/01.png)
 
 ## 混合函数 BlendFunction
 
@@ -632,7 +632,7 @@ FNA中是行向量约定，因此是transform \* ortho
 
   于是矩阵如下
 
-  ![图片](images/tutorials/6c96300dd6dc2d3b3f394d89.png)
+  ![图片](images/tutorials/spritebatch-begin/02.png)
 
   这里利用齐次坐标实现了平移和缩放
 

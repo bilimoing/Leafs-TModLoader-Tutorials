@@ -68,7 +68,7 @@
 
 你家向导和其他那些需要一座房子才可以入住、并且死后会复生的 NPC，即为常驻类。这也是本文的主要内容。
 
-![图片](images/tutorials/b750be17e188ee067371e4a5.png)
+![图片](images/tutorials/town-npc/01.png)
 
 *一个典型的常驻 NPC，其入住房屋会标有旗帜（这不废话嘛 ×）。*
 
@@ -76,7 +76,7 @@
 
 像旅行商人那样，白天有几率刷新、黄昏时消失的 NPC。
 
-![图片](images/tutorials/378ff47c15c1340a241adbf6.png)
+![图片](images/tutorials/town-npc/02.png)
 
 *一个典型游商（NPC），注意入住列表里没有他的头像。*
 
@@ -86,7 +86,7 @@
 
 也就是像骷髅商人和地牢老人那样的，允许对话或交易、却无法入住的 NPC。
 
-![图片](images/tutorials/86527eefada595a79a3dbc72.png)
+![图片](images/tutorials/town-npc/03.png)
 
 *一个第三类 NPC。*
 
@@ -100,7 +100,7 @@
 
 还是像你家向导那样，单次攻击只显示一帧动画，发射弹幕。一般这种 NPC 会持有武器，后面会讲如何给 NPC 设置武器。
 
-![图片](images/tutorials/70dbdcf674162276bdd96cbe.png)
+![图片](images/tutorials/town-npc/04.png)
 
 *射手类 NPC 正在攻击。*
 
@@ -108,7 +108,7 @@
 
 像商人一样，单次攻击有四帧动画，发射弹幕，不持有武器。这种 NPC 最为常见，也是最好做的 NPC。
 
-![图片](images/tutorials/4fe06d5c350bed86d04d239c.png)
+![图片](images/tutorials/town-npc/05.png)
 
 *投掷类 NPC 正在攻击，图中所示为商人攻击帧数的第三帧。*
 
@@ -118,7 +118,7 @@
 
 一般会自带一个（发光发热的）魔法光环。同样的，不持有武器。
 
-![图片](images/tutorials/4cbfeea77802a21a2c18da8f.png)
+![图片](images/tutorials/town-npc/06.png)
 
 *法师类 NPC 正在攻击。*
 
@@ -128,7 +128,7 @@
 
 和染料商一样，单次攻击有四帧动画，不发射弹幕，持有武器。
 
-![图片](images/tutorials/93650c62feb014a41cd1af65.png)
+![图片](images/tutorials/town-npc/07.png)
 
 *战士类 NPC 正在攻击。*
 
@@ -144,7 +144,7 @@
 
 想要制做 **城镇NPC**，第一步自然是搞到一张 **城镇NPC** 贴图。如果你没有准备贴图也没关系，教程这边给大家提供了一张 **可爱苦力怕** 贴图，大家可以下载使用。
 
-![图片](images/tutorials/98ffafa1f53212a16a5739dd.png)
+![图片](images/tutorials/town-npc/08.png)
 
 然后，用你的 VS 新建一个项目，这里就叫 `TestNPC`：
 
@@ -162,11 +162,11 @@ namespace DemoMod.Content.NPCs.TownNPCs
 
 城镇 NPC 也属于NPC，所以要继承 `ModNPC` 类
 
-![图片](images/tutorials/13d636d118715072d0ecb346.png)
+![图片](images/tutorials/town-npc/09.png)
 
 你可能注意到了上面的**[AutoloadHead]**，这段代码就是自动加载一个NPC的 **小地图图标** 用的，
 
-![图片](images/tutorials/a73ec34fdffc66291a20a230.png)
+![图片](images/tutorials/town-npc/10.png)
 
 小地图图标的名字为：**该NPC类名**加**\_Head**（比如**TestNPC\_Head**）。
 
@@ -345,16 +345,16 @@ private void SetupNPCProfile()
 
 这样子就可以不管派对形态了。
 
-|![图片](images/tutorials/5cc6118a83b932d4f901950a.png)|![图片](images/tutorials/5b4c9f8cb5f0535d367995a4.png)|
+|![图片](images/tutorials/town-npc/11.png)|![图片](images/tutorials/town-npc/12.png)|
 |---|---|
 
-![图片](images/tutorials/6f369d74d2b4acbc2b9c6ca8.png)
+![图片](images/tutorials/town-npc/13.png)
 
-![图片](images/tutorials/83907d923c1a4669f267b578.png)
+![图片](images/tutorials/town-npc/14.png)
 
 这边再给出我们其他形态的 **NPC** 图
 
-![图片](images/tutorials/b58ed2fb866120f591af5028.png)
+![图片](images/tutorials/town-npc/15.png)
 
 像这个样子摆放整齐，就可以了（）
 
@@ -639,7 +639,7 @@ public override void SetDefaults()
 
 如果使用了这个，建议看看你套用的NPC的实际帧数，比如渔夫NPC虽然算是投掷类，但他只有23帧，不同于商人的25帧；如果**帧数写错了**或者 **animationType 套错了**，你的NPC可能就会变成“变形金刚”（） 然后我们粘贴代码，进入游戏：
 
-![图片](images/tutorials/ab47b0060e1fcd4610aaf0b4.gif)
+![图片](images/tutorials/town-npc/16.gif)
 
 非常好玩！
 
@@ -1644,7 +1644,7 @@ public override void TownNPCAttackMagic(ref float auraLightMultiplier)
 
 好的！这样一来，这个NPC就拥有了作战能力，他可以自己保护自己了！我们粘贴代码，进入世界，然后放一点怪物：
 
-![图片](images/tutorials/b7f0bf73bc00268e38376bc2.gif)
+![图片](images/tutorials/town-npc/17.gif)
 
 后续苦力怕被木乃伊杀死了，死因是攻击速度过慢，弹道乱飞，反射弧过长
 
@@ -1658,27 +1658,27 @@ public override void TownNPCAttackMagic(ref float auraLightMultiplier)
 
 我们先看看这个NPC做成啥样了吧：
 
-![图片](images/tutorials/16d208928a93561d774da22a.png)
+![图片](images/tutorials/town-npc/18.png)
 
 *一只叫\*\*怪 的苦力怕*
 
-![图片](images/tutorials/d54c0ea212457cd400a44efc.png)
+![图片](images/tutorials/town-npc/19.png)
 
 *聊天，以及我们添加的商店按钮*
 
-![图片](images/tutorials/423c3dbc739aa14d26495c85.png)
+![图片](images/tutorials/town-npc/20.png)
 
 ***神秘红色刀***
 
-![图片](images/tutorials/0b3f3b3a122bd9751518ca95.png)
+![图片](images/tutorials/town-npc/21.png)
 
 *进攻！！（*~~*打的真“准”*~~*）*
 
-![图片](images/tutorials/f873d6410296ef754403117b.png)
+![图片](images/tutorials/town-npc/22.png)
 
 *派对*
 
-![图片](images/tutorials/31fe2fb6d33858c359ff9b6f.png)
+![图片](images/tutorials/town-npc/23.png)
 
 *（*~~*帽子怎么戴的啊喂！*~~*）*
 
@@ -1690,17 +1690,17 @@ public override void TownNPCAttackMagic(ref float auraLightMultiplier)
 
 上面那些关于NPC攻击设置函数并非只能填写固有内容，**TownNPCAttackProj**表示的是当**这个NPC发射弹幕时的状态**，既然都发射弹幕了嘛，你可以在里面写一些奇奇怪怪的东西
 
-![图片](images/tutorials/b4bca4c7e5ef5b81e84e20b8.png)
+![图片](images/tutorials/town-npc/24.png)
 
 *复刻棱镜*
 
 在 `TownNPCAttackProj` 里设置NPC发射弹幕的方式，这样还可以忽略`TownNPCAttackProjSpeed`即使近战NPC无法使用`TownNPCAttackProj`，我们还是可以在`TownNPCAttackSwing`里动手脚
 
-![图片](images/tutorials/f3121ff2bcb91e84539f7790.png)
+![图片](images/tutorials/town-npc/25.png)
 
 ~~食我泰拉刃杂修！~~
 
-![图片](images/tutorials/147dfcd1429d3b2a3fe33d98.png)
+![图片](images/tutorials/town-npc/26.png)
 
 好吧，电流涌动不行，这个是绑定玩家的
 
@@ -2334,7 +2334,7 @@ NPC 的贴图制作复杂且繁琐。好在社区里有一些工具，能帮我�
 
 ### 角色外观导出Mod
 
-![图片](images/tutorials/98059452adf775d32d1adfdf.png)
+![图片](images/tutorials/town-npc/27.png)
 
 [创意工坊链接&gt;&gt;](https://steamcommunity.com/sharedfiles/filedetails/?id=3819727454)
 
@@ -2342,7 +2342,7 @@ NPC 的贴图制作复杂且繁琐。好在社区里有一些工具，能帮我�
 
 ### 角色创建预设Mod
 
-![教程配图 30](images/tutorials/f45e488b16ec07d7f82224c6.png)
+![教程配图 30](images/tutorials/town-npc/28.png)
 
 [创意工坊链接&gt;&gt;](https://steamcommunity.com/sharedfiles/filedetails/?id=3493069544)
 
@@ -2350,7 +2350,7 @@ NPC 的贴图制作复杂且繁琐。好在社区里有一些工具，能帮我�
 
 ### Mornia-Cherry的工具集
 
-![教程配图 30](images/tutorials/8bb68dcef68ae67b95374bb2.png)
+![教程配图 30](images/tutorials/town-npc/29.png)
 
 [跳转网页链接 &gt;&gt; ](https://trtool.yingtaoshu.org/)
 

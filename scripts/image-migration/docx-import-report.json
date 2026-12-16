@@ -14,7 +14,7 @@
     "count": 7,
     "mapping": [
       {
-        "url": "images/tutorials/07faa097ceff73cc52616334.png",
+        "url": "images/tutorials/entity-source/01.png",
         "width": 553.33,
         "height": 351.22,
         "relationship": "rId5",
@@ -23,7 +23,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/cb4713d93e3dfaa6355fdd0f.png",
+        "url": "images/tutorials/entity-source/02.png",
         "width": 553.33,
         "height": 433.62,
         "relationship": "rId6",
@@ -32,7 +32,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6b7d85edf2dcd8a6f738cfa6.png",
+        "url": "images/tutorials/entity-source/03.png",
         "width": 553.33,
         "height": 327.09,
         "relationship": "rId7",
@@ -41,7 +41,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/931343a9fbf26a1ff14fa877.png",
+        "url": "images/tutorials/entity-source/04.png",
         "width": 353,
         "height": 201,
         "relationship": "rId8",
@@ -50,7 +50,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2c157dbc75555e6bf64c635c.png",
+        "url": "images/tutorials/entity-source/05.png",
         "width": 548,
         "height": 493,
         "relationship": "rId9",
@@ -59,7 +59,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5a811c530d4efe72025d821c.png",
+        "url": "images/tutorials/entity-source/06.png",
         "width": 397,
         "height": 313,
         "relationship": "rId10",
@@ -68,7 +68,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/847a5c1c422e255cd3fe26b0.png",
+        "url": "images/tutorials/entity-source/07.png",
         "width": 497,
         "height": 423,
         "relationship": "rId11",
@@ -88,7 +88,7 @@
     "count": 2,
     "mapping": [
       {
-        "url": "images/tutorials/d2c5fe4bdade575f9506d0f2.png",
+        "url": "images/tutorials/spritebatch-begin/01.png",
         "width": 553.33,
         "height": 338.04,
         "relationship": "rId18",
@@ -97,7 +97,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6c96300dd6dc2d3b3f394d89.png",
+        "url": "images/tutorials/spritebatch-begin/02.png",
         "width": 290,
         "height": 172,
         "relationship": "rId99",
@@ -112,7 +112,7 @@
     "count": 8,
     "mapping": [
       {
-        "url": "images/tutorials/734660ec3c4f99c0a51c03dd.jpeg",
+        "url": "images/tutorials/simple-mount/01.jpeg",
         "width": 224,
         "height": 224,
         "relationship": "rId5",
@@ -121,7 +121,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1b002483433c6ed2dba4f7e6.png",
+        "url": "images/tutorials/simple-mount/02.png",
         "width": 339.33,
         "height": 339.33,
         "relationship": "rId6",
@@ -130,7 +130,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/30346226142cbb6749894bf0.png",
+        "url": "images/tutorials/simple-mount/03.png",
         "width": 199.6,
         "height": 339.33,
         "relationship": "rId7",
@@ -139,7 +139,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f64cfb458bdca9023ea42aa1.png",
+        "url": "images/tutorials/simple-mount/04.png",
         "width": 183.36,
         "height": 660.08,
         "relationship": "rId8",
@@ -148,7 +148,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f64cfb458bdca9023ea42aa1.png",
+        "url": "images/tutorials/simple-mount/04.png",
         "width": 183.36,
         "height": 660.08,
         "relationship": "rId9",
@@ -157,7 +157,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d8269d79012f6afd08f2b371.png",
+        "url": "images/tutorials/simple-mount/06.png",
         "width": 165.02,
         "height": 660.08,
         "relationship": "rId10",
@@ -166,7 +166,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d9e4ef3fc93f34a78273a8bc.jpeg",
+        "url": "images/tutorials/simple-mount/07.jpeg",
         "width": 234,
         "height": 282.66,
         "relationship": "rId11",
@@ -175,7 +175,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c8ceeb17583c9803c72f26d1.gif",
+        "url": "images/tutorials/simple-mount/08.gif",
         "width": 161,
         "height": 152.61,
         "relationship": "rId12",
@@ -190,7 +190,7 @@
     "count": 4,
     "mapping": [
       {
-        "url": "images/tutorials/edf14ac5c4524253e5563c56.png",
+        "url": "images/tutorials/dotnet-sdk-setup/01.png",
         "width": 553.33,
         "height": 332.77,
         "relationship": "rId5",
@@ -199,7 +199,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1d6844d9c77e74f6f7fcf270.png",
+        "url": "images/tutorials/dotnet-sdk-setup/02.png",
         "width": 553.33,
         "height": 415.51,
         "relationship": "rId6",
@@ -208,7 +208,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/df72b6dfae05ac97703ee34a.png",
+        "url": "images/tutorials/dotnet-sdk-setup/03.png",
         "width": 553.33,
         "height": 327.71,
         "relationship": "rId7",
@@ -217,7 +217,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/af563135f3a01e2a3f89af74.png",
+        "url": "images/tutorials/dotnet-sdk-setup/04.png",
         "width": 553.33,
         "height": 423.53,
         "relationship": "rId8",
@@ -232,7 +232,7 @@
     "count": 41,
     "mapping": [
       {
-        "url": "images/tutorials/3e268491b5737d735a2d46a4.png",
+        "url": "images/tutorials/shader-introduction/01.png",
         "width": 553.33,
         "height": 280.36,
         "relationship": "rId5",
@@ -241,7 +241,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0e1e076a5a7b1ae333faf40a.jpeg",
+        "url": "images/tutorials/shader-introduction/02.jpeg",
         "width": 553.33,
         "height": 373.6,
         "relationship": "rId6",
@@ -250,7 +250,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/37f8dd239fe7961787beaf44.png",
+        "url": "images/tutorials/shader-introduction/03.png",
         "width": 506,
         "height": 417,
         "relationship": "rId7",
@@ -259,7 +259,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/509b63bbf2b3c899847395ff.jpeg",
+        "url": "images/tutorials/shader-introduction/04.jpeg",
         "width": 553.33,
         "height": 326.79,
         "relationship": "rId8",
@@ -268,7 +268,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a9ed5c6548b63184a26040fb.png",
+        "url": "images/tutorials/shader-introduction/05.png",
         "width": 553.33,
         "height": 225.07,
         "relationship": "rId9",
@@ -277,7 +277,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1d7aa3d73c0f4d1240843977.png",
+        "url": "images/tutorials/shader-introduction/06.png",
         "width": 553.33,
         "height": 235.6,
         "relationship": "rId10",
@@ -286,7 +286,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/eb43bb21a70f51ba96e26330.png",
+        "url": "images/tutorials/shader-introduction/07.png",
         "width": 433,
         "height": 252.03,
         "relationship": "rId11",
@@ -295,7 +295,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3c86fc76302aa47559cf105c.png",
+        "url": "images/tutorials/shader-introduction/08.png",
         "width": 274,
         "height": 144,
         "relationship": "rId12",
@@ -304,7 +304,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/79164b1a37731a9284b5b2d9.gif",
+        "url": "images/tutorials/shader-introduction/09.gif",
         "width": 553.33,
         "height": 350.2,
         "relationship": "rId13",
@@ -313,7 +313,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6d46f8388f17e7fda6a43867.png",
+        "url": "images/tutorials/shader-introduction/10.png",
         "width": 553.33,
         "height": 478.96,
         "relationship": "rId14",
@@ -322,7 +322,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/25df80a8da8c07d36673ff0a.png",
+        "url": "images/tutorials/shader-introduction/11.png",
         "width": 553.33,
         "height": 319.69,
         "relationship": "rId15",
@@ -331,7 +331,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/220b0c90a5815911dccd36bd.png",
+        "url": "images/tutorials/shader-introduction/12.png",
         "width": 260,
         "height": 71.91,
         "relationship": "rId16",
@@ -340,7 +340,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/13d57857e2c93c08e7f7ad17.png",
+        "url": "images/tutorials/shader-introduction/13.png",
         "width": 523,
         "height": 302.26,
         "relationship": "rId17",
@@ -349,7 +349,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9f88ee45e1faf1d8006f2e89.png",
+        "url": "images/tutorials/shader-introduction/14.png",
         "width": 324,
         "height": 153,
         "relationship": "rId18",
@@ -358,7 +358,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4032c2561f058642751cabfc.png",
+        "url": "images/tutorials/shader-introduction/15.png",
         "width": 553.33,
         "height": 237.46,
         "relationship": "rId19",
@@ -367,7 +367,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/da4a30111f61141dcc4136c0.png",
+        "url": "images/tutorials/shader-introduction/16.png",
         "width": 548,
         "height": 420.25,
         "relationship": "rId20",
@@ -376,7 +376,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0c20352209edf9371eb5bd2a.png",
+        "url": "images/tutorials/shader-introduction/17.png",
         "width": 553.33,
         "height": 358.09,
         "relationship": "rId21",
@@ -385,7 +385,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2d68cf139b2a48634deae8c5.png",
+        "url": "images/tutorials/shader-introduction/18.png",
         "width": 337,
         "height": 253,
         "relationship": "rId22",
@@ -394,7 +394,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/22701ac932c6a53cec17394b.png",
+        "url": "images/tutorials/shader-introduction/19.png",
         "width": 500,
         "height": 367,
         "relationship": "rId23",
@@ -403,7 +403,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/edb2b36b5c16e375b2922115.png",
+        "url": "images/tutorials/shader-introduction/20.png",
         "width": 347,
         "height": 347,
         "relationship": "rId25",
@@ -412,7 +412,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/35274a2f6173beae390b2f0a.gif",
+        "url": "images/tutorials/shader-introduction/21.gif",
         "width": 487,
         "height": 408,
         "relationship": "rId27",
@@ -421,7 +421,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9f57dd2a3fe805727db0fc0a.gif",
+        "url": "images/tutorials/shader-introduction/22.gif",
         "width": 553.33,
         "height": 378.26,
         "relationship": "rId28",
@@ -430,7 +430,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/bf33e71d3970342c9cf0c941.png",
+        "url": "images/tutorials/shader-introduction/23.png",
         "width": 553.33,
         "height": 161.29,
         "relationship": "rId29",
@@ -439,7 +439,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0e16ed25b94fd8e9f15176c0.jpeg",
+        "url": "images/tutorials/shader-introduction/24.jpeg",
         "width": 217,
         "height": 183.62,
         "relationship": "rId30",
@@ -448,7 +448,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f1ab98ef0292107ce44e286a.png",
+        "url": "images/tutorials/shader-introduction/25.png",
         "width": 403,
         "height": 84,
         "relationship": "rId31",
@@ -457,7 +457,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/63bd5d1f8ddc85cf144922ba.png",
+        "url": "images/tutorials/shader-introduction/26.png",
         "width": 398,
         "height": 90,
         "relationship": "rId32",
@@ -466,7 +466,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/800b773cab7271758d3e4230.jpeg",
+        "url": "images/tutorials/shader-introduction/27.jpeg",
         "width": 412,
         "height": 294.97,
         "relationship": "rId33",
@@ -475,7 +475,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/fd3edf994b9a202c5645b7fc.png",
+        "url": "images/tutorials/shader-introduction/28.png",
         "width": 418,
         "height": 299.27,
         "relationship": "rId34",
@@ -484,7 +484,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a957ad4d75ba9e9c158f0819.png",
+        "url": "images/tutorials/shader-introduction/29.png",
         "width": 426,
         "height": 304.99,
         "relationship": "rId35",
@@ -493,7 +493,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/56b2f16af9f1f124d7a26056.png",
+        "url": "images/tutorials/shader-introduction/30.png",
         "width": 553.33,
         "height": 331.04,
         "relationship": "rId36",
@@ -502,7 +502,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a463a39c1fb4e144cd6dbecb.gif",
+        "url": "images/tutorials/shader-introduction/31.gif",
         "width": 463,
         "height": 292.03,
         "relationship": "rId37",
@@ -511,7 +511,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/436547f36c5d82f1ef5f8336.gif",
+        "url": "images/tutorials/shader-introduction/32.gif",
         "width": 462,
         "height": 340,
         "relationship": "rId38",
@@ -520,7 +520,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f0f9471f16c682e15e9e7ebe.png",
+        "url": "images/tutorials/shader-introduction/33.png",
         "width": 553.33,
         "height": 230.81,
         "relationship": "rId39",
@@ -529,7 +529,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f7dd86cd073ba9c568713992.png",
+        "url": "images/tutorials/shader-introduction/34.png",
         "width": 553.33,
         "height": 292.81,
         "relationship": "rId40",
@@ -538,7 +538,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/07f363a5f3457c5e360354cb.png",
+        "url": "images/tutorials/shader-introduction/35.png",
         "width": 553.33,
         "height": 292.81,
         "relationship": "rId41",
@@ -547,7 +547,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/fa9a723e4c388d77abf6eaa3.png",
+        "url": "images/tutorials/shader-introduction/36.png",
         "width": 553.33,
         "height": 292.81,
         "relationship": "rId42",
@@ -556,7 +556,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/11bab50d8a8af62b6c3d7f2b.png",
+        "url": "images/tutorials/shader-introduction/37.png",
         "width": 553.33,
         "height": 291.08,
         "relationship": "rId43",
@@ -565,7 +565,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/090245921458136302d8874e.png",
+        "url": "images/tutorials/shader-introduction/38.png",
         "width": 283,
         "height": 102,
         "relationship": "rId44",
@@ -574,7 +574,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a170a8c632540f8beb7df74a.png",
+        "url": "images/tutorials/shader-introduction/39.png",
         "width": 553.33,
         "height": 294.25,
         "relationship": "rId45",
@@ -583,7 +583,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/983e7a30c15ee22f747e88e6.png",
+        "url": "images/tutorials/shader-introduction/40.png",
         "width": 553.33,
         "height": 295.98,
         "relationship": "rId46",
@@ -592,7 +592,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6155a56fff58c420bf10c220.png",
+        "url": "images/tutorials/shader-introduction/41.png",
         "width": 122,
         "height": 122,
         "relationship": "rId47",
@@ -607,7 +607,7 @@
     "count": 3,
     "mapping": [
       {
-        "url": "images/tutorials/253facce8c45ec891837c295.png",
+        "url": "images/tutorials/visual-studio-setup/01.png",
         "width": 553.33,
         "height": 273.21,
         "relationship": "rId5",
@@ -616,7 +616,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2bb564fda0d3343eee9e5334.png",
+        "url": "images/tutorials/visual-studio-setup/02.png",
         "width": 553.33,
         "height": 333.65,
         "relationship": "rId6",
@@ -625,7 +625,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8f161b254dfa34abb56b0f15.png",
+        "url": "images/tutorials/visual-studio-setup/03.png",
         "width": 553.33,
         "height": 301.11,
         "relationship": "rId7",
@@ -645,7 +645,7 @@
     "count": 10,
     "mapping": [
       {
-        "url": "images/tutorials/047c388eec30a198fda560a7.gif",
+        "url": "images/tutorials/drawing-shadow-trails/01.gif",
         "width": 553.33,
         "height": 328.63,
         "relationship": "rId5",
@@ -654,7 +654,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7ffcd09caf9e0a6dba67fe5f.jpeg",
+        "url": "images/tutorials/drawing-shadow-trails/02.jpeg",
         "width": 181,
         "height": 179.39,
         "relationship": "rId6",
@@ -663,7 +663,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/dee82bb550e2dfeb4324005b.png",
+        "url": "images/tutorials/drawing-shadow-trails/03.png",
         "width": 553.33,
         "height": 250.32,
         "relationship": "rId7",
@@ -672,7 +672,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9a9559741e604d6583f5e581.png",
+        "url": "images/tutorials/drawing-shadow-trails/04.png",
         "width": 314,
         "height": 171,
         "relationship": "rId8",
@@ -681,7 +681,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/163c8a6b2ad5e87c03a332c2.png",
+        "url": "images/tutorials/drawing-shadow-trails/05.png",
         "width": 516,
         "height": 299.8,
         "relationship": "rId9",
@@ -690,7 +690,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e4b4816065f930793ca61d17.png",
+        "url": "images/tutorials/drawing-shadow-trails/06.png",
         "width": 541,
         "height": 293.39,
         "relationship": "rId10",
@@ -699,7 +699,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a3b9c7b064c0d15885f85554.png",
+        "url": "images/tutorials/drawing-shadow-trails/07.png",
         "width": 85.31,
         "height": 511.87,
         "relationship": "rId11",
@@ -708,7 +708,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e808273357c9f4c5a327c1a4.png",
+        "url": "images/tutorials/drawing-shadow-trails/08.png",
         "width": 180.66,
         "height": 511.87,
         "relationship": "rId12",
@@ -717,7 +717,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5a0713050e39cbd0e799089b.png",
+        "url": "images/tutorials/drawing-shadow-trails/09.png",
         "width": 147.66,
         "height": 511.87,
         "relationship": "rId13",
@@ -726,7 +726,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/086b4a64bdba7e8ad67626ea.png",
+        "url": "images/tutorials/drawing-shadow-trails/10.png",
         "width": 110.91,
         "height": 511.87,
         "relationship": "rId14",
@@ -741,7 +741,7 @@
     "count": 17,
     "mapping": [
       {
-        "url": "images/tutorials/424ec7e66965f288d958d068.png",
+        "url": "images/tutorials/template-sword/01.png",
         "width": 553.33,
         "height": 176.63,
         "relationship": "rId5",
@@ -750,7 +750,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/138e7f888a9e2b6f8e5f1fe9.png",
+        "url": "images/tutorials/template-sword/02.png",
         "width": 553.33,
         "height": 296.26,
         "relationship": "rId6",
@@ -759,7 +759,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/25945fddce09efdfc19daa30.png",
+        "url": "images/tutorials/template-sword/03.png",
         "width": 342,
         "height": 237,
         "relationship": "rId7",
@@ -768,7 +768,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d93b4381efc6e7d5b3b30fd5.png",
+        "url": "images/tutorials/template-sword/04.png",
         "width": 553.33,
         "height": 296.84,
         "relationship": "rId8",
@@ -777,7 +777,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b83dccaeb48c787dbd67c90f.png",
+        "url": "images/tutorials/template-sword/05.png",
         "width": 553.33,
         "height": 118.91,
         "relationship": "rId9",
@@ -786,7 +786,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4ec752d09bf672732cd06253.png",
+        "url": "images/tutorials/template-sword/06.png",
         "width": 142,
         "height": 61,
         "relationship": "rId10",
@@ -795,7 +795,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4921b304f2430fefad0918b8.png",
+        "url": "images/tutorials/template-sword/07.png",
         "width": 196,
         "height": 236,
         "relationship": "rId11",
@@ -804,7 +804,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/dc58a80f14ee1e6413bab9a3.png",
+        "url": "images/tutorials/template-sword/08.png",
         "width": 546,
         "height": 454,
         "relationship": "rId12",
@@ -813,7 +813,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/483eeaf6f457f736ad9c32be.png",
+        "url": "images/tutorials/template-sword/09.png",
         "width": 344,
         "height": 90,
         "relationship": "rId13",
@@ -822,7 +822,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/26b538a0745a516d119dd333.png",
+        "url": "images/tutorials/template-sword/10.png",
         "width": 245,
         "height": 87,
         "relationship": "rId14",
@@ -831,7 +831,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6cc8339df3818535257976d8.png",
+        "url": "images/tutorials/template-sword/11.png",
         "width": 216,
         "height": 93,
         "relationship": "rId15",
@@ -840,7 +840,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3c595c0f8c0ea03b1e3476ea.png",
+        "url": "images/tutorials/template-sword/12.png",
         "width": 553.33,
         "height": 114.25,
         "relationship": "rId16",
@@ -849,7 +849,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7074911a3e349c9199f45fe4.png",
+        "url": "images/tutorials/template-sword/13.png",
         "width": 323,
         "height": 326.92,
         "relationship": "rId17",
@@ -858,7 +858,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/98927f1b86b705624b3e7608.gif",
+        "url": "images/tutorials/template-sword/14.gif",
         "width": 553.33,
         "height": 414.35,
         "relationship": "rId18",
@@ -867,7 +867,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/72d58de7772eb7298f624879.png",
+        "url": "images/tutorials/template-sword/15.png",
         "width": 553.33,
         "height": 395.67,
         "relationship": "rId19",
@@ -876,7 +876,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/17d81b4c030037c8ed094131.gif",
+        "url": "images/tutorials/template-sword/16.gif",
         "width": 553.33,
         "height": 294.19,
         "relationship": "rId20",
@@ -885,7 +885,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0d5dfa166d4cf56ff1353533.png",
+        "url": "images/tutorials/template-sword/17.png",
         "width": 415,
         "height": 153,
         "relationship": "rId21",
@@ -900,7 +900,7 @@
     "count": 9,
     "mapping": [
       {
-        "url": "images/tutorials/47c0835d71b33d37b6fc3233.gif",
+        "url": "images/tutorials/dual-use-weapons/01.gif",
         "width": 553.33,
         "height": 355.94,
         "relationship": "rId5",
@@ -909,7 +909,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1e529a1be0488419c7938c5e.gif",
+        "url": "images/tutorials/dual-use-weapons/02.gif",
         "width": 552,
         "height": 350,
         "relationship": "rId6",
@@ -918,7 +918,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/effe8c6b1a262471ea5f4b00.png",
+        "url": "images/tutorials/dual-use-weapons/03.png",
         "width": 553.33,
         "height": 130.96,
         "relationship": "rId7",
@@ -927,7 +927,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b5a8480d6b04682bcc318f00.png",
+        "url": "images/tutorials/dual-use-weapons/04.png",
         "width": 474,
         "height": 286.27,
         "relationship": "rId8",
@@ -936,7 +936,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c22e41a0893a207e09234ac6.gif",
+        "url": "images/tutorials/dual-use-weapons/05.gif",
         "width": 549,
         "height": 329,
         "relationship": "rId9",
@@ -945,7 +945,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d1be53da69141509e9bc6522.png",
+        "url": "images/tutorials/dual-use-weapons/06.png",
         "width": 553.33,
         "height": 111.25,
         "relationship": "rId10",
@@ -954,7 +954,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/22b8238f022af7d6dd0a2a7f.gif",
+        "url": "images/tutorials/dual-use-weapons/07.gif",
         "width": 553.33,
         "height": 385.82,
         "relationship": "rId11",
@@ -963,7 +963,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/45c5a53cb1311142255bbcd5.png",
+        "url": "images/tutorials/dual-use-weapons/08.png",
         "width": 553.33,
         "height": 148.13,
         "relationship": "rId12",
@@ -972,7 +972,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/05b1a79ea443f327e5b6891b.gif",
+        "url": "images/tutorials/dual-use-weapons/09.gif",
         "width": 552,
         "height": 350,
         "relationship": "rId13",
@@ -987,7 +987,7 @@
     "count": 23,
     "mapping": [
       {
-        "url": "images/tutorials/2e215e53a1907d07323ed4da.png",
+        "url": "images/tutorials/trigonometry/01.png",
         "width": 412,
         "height": 303,
         "relationship": "rId5",
@@ -996,7 +996,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0be60d6f61d343534ec87472.png",
+        "url": "images/tutorials/trigonometry/02.png",
         "width": 25,
         "height": 61,
         "relationship": "rId6",
@@ -1005,7 +1005,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0be60d6f61d343534ec87472.png",
+        "url": "images/tutorials/trigonometry/02.png",
         "width": 25,
         "height": 61,
         "relationship": "rId6",
@@ -1014,7 +1014,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/26f1a49df222473cee8b5f57.gif",
+        "url": "images/tutorials/trigonometry/04.gif",
         "width": 553.33,
         "height": 315.15,
         "relationship": "rId7",
@@ -1023,7 +1023,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/15ad00c0041612276389514c.png",
+        "url": "images/tutorials/trigonometry/05.png",
         "width": 386,
         "height": 262,
         "relationship": "rId8",
@@ -1032,7 +1032,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/95d8fa563c3b23083045b985.png",
+        "url": "images/tutorials/trigonometry/06.png",
         "width": 145,
         "height": 78,
         "relationship": "rId9",
@@ -1041,7 +1041,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9e06c82efed88000da6d168f.png",
+        "url": "images/tutorials/trigonometry/07.png",
         "width": 149,
         "height": 78,
         "relationship": "rId10",
@@ -1050,7 +1050,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a290c1d9e90670c8f3dbb46d.png",
+        "url": "images/tutorials/trigonometry/08.png",
         "width": 147,
         "height": 78,
         "relationship": "rId11",
@@ -1059,7 +1059,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d82e10885c37b4bb03c494c3.png",
+        "url": "images/tutorials/trigonometry/09.png",
         "width": 521,
         "height": 65,
         "relationship": "rId12",
@@ -1068,7 +1068,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/15ad00c0041612276389514c.png",
+        "url": "images/tutorials/trigonometry/05.png",
         "width": 386,
         "height": 262,
         "relationship": "rId8",
@@ -1077,7 +1077,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ede11dee05d6258003d2f29f.png",
+        "url": "images/tutorials/trigonometry/11.png",
         "width": 238,
         "height": 37,
         "relationship": "rId13",
@@ -1086,7 +1086,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/436d50ca19067625ad7a859a.png",
+        "url": "images/tutorials/trigonometry/12.png",
         "width": 553.33,
         "height": 9.83,
         "relationship": "rId14",
@@ -1095,7 +1095,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/26e279e75c034d0921f931f6.png",
+        "url": "images/tutorials/trigonometry/13.png",
         "width": 84,
         "height": 114,
         "relationship": "rId15",
@@ -1104,7 +1104,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b5d0a2d0c0cfed3907beb7b5.png",
+        "url": "images/tutorials/trigonometry/14.png",
         "width": 96,
         "height": 102,
         "relationship": "rId16",
@@ -1113,7 +1113,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/fda961f76f0a78fcc8ff02d1.png",
+        "url": "images/tutorials/trigonometry/15.png",
         "width": 163,
         "height": 73,
         "relationship": "rId17",
@@ -1122,7 +1122,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/436d50ca19067625ad7a859a.png",
+        "url": "images/tutorials/trigonometry/12.png",
         "width": 553.33,
         "height": 9.83,
         "relationship": "rId18",
@@ -1131,7 +1131,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/beed04d158b10692c6764a4b.png",
+        "url": "images/tutorials/trigonometry/17.png",
         "width": 553.33,
         "height": 438.24,
         "relationship": "rId19",
@@ -1140,7 +1140,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4c62d639527aa8756cf84d7a.png",
+        "url": "images/tutorials/trigonometry/18.png",
         "width": 553.33,
         "height": 386.64,
         "relationship": "rId20",
@@ -1149,7 +1149,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/bed6a5069c9c1544797d9ee2.png",
+        "url": "images/tutorials/trigonometry/19.png",
         "width": 428,
         "height": 344,
         "relationship": "rId21",
@@ -1158,7 +1158,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b69dfe79f89a276f4b2bba5a.png",
+        "url": "images/tutorials/trigonometry/20.png",
         "width": 141,
         "height": 61,
         "relationship": "rId22",
@@ -1167,7 +1167,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ede11dee05d6258003d2f29f.png",
+        "url": "images/tutorials/trigonometry/11.png",
         "width": 238,
         "height": 37,
         "relationship": "rId13",
@@ -1176,7 +1176,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0384eea2f1391051b9693f89.png",
+        "url": "images/tutorials/trigonometry/22.png",
         "width": 259,
         "height": 37,
         "relationship": "rId23",
@@ -1185,7 +1185,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/436d50ca19067625ad7a859a.png",
+        "url": "images/tutorials/trigonometry/12.png",
         "width": 553.33,
         "height": 9.83,
         "relationship": "rId24",
@@ -1200,7 +1200,7 @@
     "count": 22,
     "mapping": [
       {
-        "url": "images/tutorials/e84f8c5592f6ff062092d96d.png",
+        "url": "images/tutorials/vectors/01.png",
         "width": 367,
         "height": 272,
         "relationship": "rId7",
@@ -1209,7 +1209,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/05feac06396e821bed00b39e.png",
+        "url": "images/tutorials/vectors/02.png",
         "width": 237,
         "height": 255,
         "relationship": "rId8",
@@ -1218,7 +1218,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/86335ea4ec8ac2e0959d5db4.png",
+        "url": "images/tutorials/vectors/03.png",
         "width": 412,
         "height": 306,
         "relationship": "rId9",
@@ -1227,7 +1227,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7f11bfb68bbdb5813c76a029.png",
+        "url": "images/tutorials/vectors/04.png",
         "width": 522,
         "height": 422,
         "relationship": "rId10",
@@ -1236,7 +1236,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c296d59125284576b260b2a3.png",
+        "url": "images/tutorials/vectors/05.png",
         "width": 372,
         "height": 260,
         "relationship": "rId11",
@@ -1245,7 +1245,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a5af2529f3482bcd01af7c21.png",
+        "url": "images/tutorials/vectors/06.png",
         "width": 402,
         "height": 266,
         "relationship": "rId12",
@@ -1254,7 +1254,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a1f4c8b3d8b4170ed8f34935.png",
+        "url": "images/tutorials/vectors/07.png",
         "width": 373,
         "height": 347,
         "relationship": "rId13",
@@ -1263,7 +1263,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/09624cd499d4c21e661c8c27.png",
+        "url": "images/tutorials/vectors/08.png",
         "width": 327,
         "height": 221,
         "relationship": "rId14",
@@ -1272,7 +1272,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/49501aa75a5cbd5b8a69da79.png",
+        "url": "images/tutorials/vectors/09.png",
         "width": 124,
         "height": 39,
         "relationship": "rId15",
@@ -1281,7 +1281,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0e8fb15307598332a4e7b73c.png",
+        "url": "images/tutorials/vectors/10.png",
         "width": 198,
         "height": 49,
         "relationship": "rId16",
@@ -1290,7 +1290,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8224179d122c2b30e1ea5c66.png",
+        "url": "images/tutorials/vectors/11.png",
         "width": 469,
         "height": 272,
         "relationship": "rId17",
@@ -1299,7 +1299,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d21df9587683b7e229d44880.png",
+        "url": "images/tutorials/vectors/12.png",
         "width": 66,
         "height": 69,
         "relationship": "rId18",
@@ -1308,7 +1308,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a4a5cf168c33f7a4d2abf66d.png",
+        "url": "images/tutorials/vectors/13.png",
         "width": 305,
         "height": 78,
         "relationship": "rId19",
@@ -1317,7 +1317,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/afaf2fa450763d91bce6d86f.png",
+        "url": "images/tutorials/vectors/14.png",
         "width": 357,
         "height": 202,
         "relationship": "rId20",
@@ -1326,7 +1326,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6e6a129a85a6ea59c254b907.png",
+        "url": "images/tutorials/vectors/15.png",
         "width": 343,
         "height": 249,
         "relationship": "rId21",
@@ -1335,7 +1335,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c900f455e7655c65a2ed6116.png",
+        "url": "images/tutorials/vectors/16.png",
         "width": 400,
         "height": 249,
         "relationship": "rId22",
@@ -1344,7 +1344,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/48ca173280f89518d556c653.png",
+        "url": "images/tutorials/vectors/17.png",
         "width": 553.33,
         "height": 61.07,
         "relationship": "rId23",
@@ -1353,7 +1353,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7ac789c393458cd5280e40a3.png",
+        "url": "images/tutorials/vectors/18.png",
         "width": 439,
         "height": 324,
         "relationship": "rId24",
@@ -1362,7 +1362,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/048132cdb7b49cd043772f23.png",
+        "url": "images/tutorials/vectors/19.png",
         "width": 339,
         "height": 303,
         "relationship": "rId25",
@@ -1371,7 +1371,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/cd137cf0e0cb95ed0ba094df.png",
+        "url": "images/tutorials/vectors/20.png",
         "width": 488,
         "height": 339,
         "relationship": "rId26",
@@ -1380,7 +1380,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/cd137cf0e0cb95ed0ba094df.png",
+        "url": "images/tutorials/vectors/20.png",
         "width": 488,
         "height": 339,
         "relationship": "rId26",
@@ -1389,7 +1389,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1cefe026693dbba9e5f993ed.png",
+        "url": "images/tutorials/vectors/22.png",
         "width": 264,
         "height": 191,
         "relationship": "rId27",
@@ -1404,7 +1404,7 @@
     "count": 5,
     "mapping": [
       {
-        "url": "images/tutorials/f0ea1d432b3a3e1fab665a91.gif",
+        "url": "images/tutorials/easing-and-interpolation/01.gif",
         "width": 454,
         "height": 265.42,
         "relationship": "rId5",
@@ -1413,7 +1413,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/73d589cc3553358e76de5be8.png",
+        "url": "images/tutorials/easing-and-interpolation/02.png",
         "width": 384,
         "height": 87.24,
         "relationship": "rId6",
@@ -1422,7 +1422,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9dccd0251826f6898f0815de.gif",
+        "url": "images/tutorials/easing-and-interpolation/03.gif",
         "width": 468,
         "height": 273.61,
         "relationship": "rId7",
@@ -1431,7 +1431,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5ea1c3051698a061434bd0fb.gif",
+        "url": "images/tutorials/easing-and-interpolation/04.gif",
         "width": 445,
         "height": 282.31,
         "relationship": "rId8",
@@ -1440,7 +1440,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9d461712128118f345bcccd6.png",
+        "url": "images/tutorials/easing-and-interpolation/05.png",
         "width": 553.33,
         "height": 69.17,
         "relationship": "rId12",
@@ -1455,7 +1455,7 @@
     "count": 17,
     "mapping": [
       {
-        "url": "images/tutorials/8451d275e3866f9835dd5aca.png",
+        "url": "images/tutorials/sprite-frame-drawing/01.png",
         "width": 553.33,
         "height": 124.1,
         "relationship": "rId5",
@@ -1464,7 +1464,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/05cec319db9ae6fda00e9b9f.png",
+        "url": "images/tutorials/sprite-frame-drawing/02.png",
         "width": 553.33,
         "height": 338.62,
         "relationship": "rId6",
@@ -1473,7 +1473,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/993ae5053b30d7399ea5e53b.png",
+        "url": "images/tutorials/sprite-frame-drawing/03.png",
         "width": 330,
         "height": 301.79,
         "relationship": "rId7",
@@ -1482,7 +1482,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/203166081bf73291c07078bc.png",
+        "url": "images/tutorials/sprite-frame-drawing/04.png",
         "width": 368,
         "height": 333.42,
         "relationship": "rId8",
@@ -1491,7 +1491,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6c4e1464ed0d1c7f2d624e4e.png",
+        "url": "images/tutorials/sprite-frame-drawing/05.png",
         "width": 553.33,
         "height": 386.05,
         "relationship": "rId9",
@@ -1500,7 +1500,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ad7674bf5a25020b555227e3.jpeg",
+        "url": "images/tutorials/sprite-frame-drawing/06.jpeg",
         "width": 553.33,
         "height": 326.06,
         "relationship": "rId10",
@@ -1509,7 +1509,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ef14c3c17588d7671c7e1444.png",
+        "url": "images/tutorials/sprite-frame-drawing/07.png",
         "width": 426,
         "height": 408.45,
         "relationship": "rId11",
@@ -1518,7 +1518,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/efa219d60cbd4baa5afb00d6.jpeg",
+        "url": "images/tutorials/sprite-frame-drawing/08.jpeg",
         "width": 553.33,
         "height": 447.32,
         "relationship": "rId12",
@@ -1527,7 +1527,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/efa219d60cbd4baa5afb00d6.jpeg",
+        "url": "images/tutorials/sprite-frame-drawing/08.jpeg",
         "width": 553.33,
         "height": 447.32,
         "relationship": "rId12",
@@ -1536,7 +1536,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6c955f5a55bd6d5640183c20.png",
+        "url": "images/tutorials/sprite-frame-drawing/10.png",
         "width": 553.33,
         "height": 105.05,
         "relationship": "rId13",
@@ -1545,7 +1545,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a3b9c7b064c0d15885f85554.png",
+        "url": "images/tutorials/drawing-shadow-trails/07.png",
         "width": 28,
         "height": 168,
         "relationship": "rId14",
@@ -1554,7 +1554,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/04face8034f4e671bf044c41.gif",
+        "url": "images/tutorials/sprite-frame-drawing/12.gif",
         "width": 174,
         "height": 143.35,
         "relationship": "rId15",
@@ -1563,7 +1563,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9712629a0f76b3203d40ad0b.gif",
+        "url": "images/tutorials/sprite-frame-drawing/13.gif",
         "width": 166,
         "height": 136.76,
         "relationship": "rId16",
@@ -1572,7 +1572,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5a0713050e39cbd0e799089b.png",
+        "url": "images/tutorials/drawing-shadow-trails/09.png",
         "width": 178.76,
         "height": 619.69,
         "relationship": "rId17",
@@ -1581,7 +1581,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e808273357c9f4c5a327c1a4.png",
+        "url": "images/tutorials/drawing-shadow-trails/08.png",
         "width": 218.71,
         "height": 619.69,
         "relationship": "rId18",
@@ -1590,7 +1590,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/086b4a64bdba7e8ad67626ea.png",
+        "url": "images/tutorials/drawing-shadow-trails/10.png",
         "width": 134.27,
         "height": 619.69,
         "relationship": "rId19",
@@ -1599,7 +1599,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2cdffbda93d06fee2da76e7e.png",
+        "url": "images/tutorials/sprite-frame-drawing/17.png",
         "width": 553.33,
         "height": 1.61,
         "relationship": "rId20",
@@ -1614,7 +1614,7 @@
     "count": 7,
     "mapping": [
       {
-        "url": "images/tutorials/38d2e9f5e947d406bff7fd37.gif",
+        "url": "images/tutorials/projectile-motion/01.gif",
         "width": 553.33,
         "height": 282.46,
         "relationship": "rId5",
@@ -1623,7 +1623,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3a7c5a2ed8076e4225251cf6.gif",
+        "url": "images/tutorials/projectile-motion/02.gif",
         "width": 553.33,
         "height": 341.43,
         "relationship": "rId6",
@@ -1632,7 +1632,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d0913e7db6c91be494908371.gif",
+        "url": "images/tutorials/projectile-motion/03.gif",
         "width": 553.33,
         "height": 418.24,
         "relationship": "rId7",
@@ -1641,7 +1641,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3811e8d30fb45db187bf242b.gif",
+        "url": "images/tutorials/projectile-motion/04.gif",
         "width": 553.33,
         "height": 312.79,
         "relationship": "rId8",
@@ -1650,7 +1650,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b6b5815b9bae68ea5760fcff.gif",
+        "url": "images/tutorials/projectile-motion/05.gif",
         "width": 553.33,
         "height": 458.78,
         "relationship": "rId9",
@@ -1659,7 +1659,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9b92edea0e944fda2ed86329.gif",
+        "url": "images/tutorials/projectile-motion/06.gif",
         "width": 553.33,
         "height": 385,
         "relationship": "rId10",
@@ -1668,7 +1668,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/88e6130fa1c4498ace7cdac1.gif",
+        "url": "images/tutorials/projectile-motion/07.gif",
         "width": 60,
         "height": 60,
         "relationship": "rId11",
@@ -1683,7 +1683,7 @@
     "count": 4,
     "mapping": [
       {
-        "url": "images/tutorials/358df6cab9fe78fea4120276.png",
+        "url": "images/tutorials/loot-bags-and-npc-drops/01.png",
         "width": 553.33,
         "height": 353.22,
         "relationship": "rId5",
@@ -1692,7 +1692,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ab7df47f8e0713d15dfb0b7e.png",
+        "url": "images/tutorials/loot-bags-and-npc-drops/02.png",
         "width": 553.33,
         "height": 241.97,
         "relationship": "rId6",
@@ -1701,7 +1701,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/aa2bbc1b3784fd4472c3cb4e.png",
+        "url": "images/tutorials/loot-bags-and-npc-drops/03.png",
         "width": 553.33,
         "height": 274.73,
         "relationship": "rId7",
@@ -1710,7 +1710,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/cd1fecb0886a78943fe46923.png",
+        "url": "images/tutorials/loot-bags-and-npc-drops/04.png",
         "width": 553.33,
         "height": 300.88,
         "relationship": "rId8",
@@ -1725,7 +1725,7 @@
     "count": 1,
     "mapping": [
       {
-        "url": "images/tutorials/ce9897415b18b6781e95c9cc.jpeg",
+        "url": "images/tutorials/tutorial-preface/01.jpeg",
         "width": 247,
         "height": 274.44,
         "relationship": "rId5",
@@ -1740,7 +1740,7 @@
     "count": 33,
     "mapping": [
       {
-        "url": "images/tutorials/d871315b97cc4c5d5ea75916.gif",
+        "url": "images/tutorials/item-fields-and-methods/01.gif",
         "width": 538,
         "height": 393.66,
         "relationship": "rId5",
@@ -1749,7 +1749,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d69e55dabef871c1b0c193ed.gif",
+        "url": "images/tutorials/item-fields-and-methods/02.gif",
         "width": 553.33,
         "height": 392.25,
         "relationship": "rId6",
@@ -1758,7 +1758,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/88687f27b403870ff3d389e9.png",
+        "url": "images/tutorials/item-fields-and-methods/03.png",
         "width": 194.49,
         "height": 219.7,
         "relationship": "rId7",
@@ -1767,7 +1767,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/39cf872b5f6f022226d51187.png",
+        "url": "images/tutorials/item-fields-and-methods/04.png",
         "width": 344.44,
         "height": 219.7,
         "relationship": "rId8",
@@ -1776,7 +1776,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f82e57c45c9ba28fe2540850.png",
+        "url": "images/tutorials/item-fields-and-methods/05.png",
         "width": 417,
         "height": 215,
         "relationship": "rId9",
@@ -1785,7 +1785,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/51719adb5c107b68316ae664.gif",
+        "url": "images/tutorials/item-fields-and-methods/06.gif",
         "width": 160,
         "height": 160,
         "relationship": "rId10",
@@ -1794,7 +1794,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a0335528707a72a7d2356802.png",
+        "url": "images/tutorials/item-fields-and-methods/07.png",
         "width": 553.33,
         "height": 72.75,
         "relationship": "rId11",
@@ -1803,7 +1803,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/adf48102b74defbf0d7ccdf1.png",
+        "url": "images/tutorials/item-fields-and-methods/08.png",
         "width": 553.33,
         "height": 52.74,
         "relationship": "rId12",
@@ -1812,7 +1812,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/eb43f330dad5d1d720113a20.png",
+        "url": "images/tutorials/item-fields-and-methods/09.png",
         "width": 553.33,
         "height": 321.82,
         "relationship": "rId13",
@@ -1821,7 +1821,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8adb782d3372a1f10517688a.png",
+        "url": "images/tutorials/item-fields-and-methods/10.png",
         "width": 553.33,
         "height": 244.12,
         "relationship": "rId14",
@@ -1830,7 +1830,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/60b432ec36d4a54726234be6.png",
+        "url": "images/tutorials/item-fields-and-methods/11.png",
         "width": 444,
         "height": 127,
         "relationship": "rId15",
@@ -1839,7 +1839,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/40f2b3dfcf7bd4925cd75e5e.png",
+        "url": "images/tutorials/item-fields-and-methods/12.png",
         "width": 553.33,
         "height": 219.4,
         "relationship": "rId16",
@@ -1848,7 +1848,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0b2562c4abb1bf1356aaa648.png",
+        "url": "images/tutorials/item-fields-and-methods/13.png",
         "width": 266,
         "height": 121,
         "relationship": "rId17",
@@ -1857,7 +1857,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/71ffb98cf584558996cb1e82.png",
+        "url": "images/tutorials/item-fields-and-methods/14.png",
         "width": 523,
         "height": 61,
         "relationship": "rId18",
@@ -1866,7 +1866,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5d3883ee048a307de47d4d7d.png",
+        "url": "images/tutorials/item-fields-and-methods/15.png",
         "width": 553.33,
         "height": 67.61,
         "relationship": "rId19",
@@ -1875,7 +1875,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8530251d40c3b8441e641aa9.png",
+        "url": "images/tutorials/item-fields-and-methods/16.png",
         "width": 347,
         "height": 166.85,
         "relationship": "rId20",
@@ -1884,7 +1884,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a3adc055ee835fa882104248.gif",
+        "url": "images/tutorials/item-fields-and-methods/17.gif",
         "width": 553.33,
         "height": 344.56,
         "relationship": "rId21",
@@ -1893,7 +1893,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b2afc9094b2c7d73b344e7c2.png",
+        "url": "images/tutorials/item-fields-and-methods/18.png",
         "width": 553.33,
         "height": 179.88,
         "relationship": "rId22",
@@ -1902,7 +1902,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4d350837893d69d2e4786bc7.gif",
+        "url": "images/tutorials/item-fields-and-methods/19.gif",
         "width": 541,
         "height": 397,
         "relationship": "rId23",
@@ -1911,7 +1911,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2009dc6049da9dbe205d2b9f.png",
+        "url": "images/tutorials/item-fields-and-methods/20.png",
         "width": 553.33,
         "height": 55.67,
         "relationship": "rId24",
@@ -1920,7 +1920,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e24e337254531ad5b16311d0.png",
+        "url": "images/tutorials/item-fields-and-methods/21.png",
         "width": 553.33,
         "height": 119.5,
         "relationship": "rId25",
@@ -1929,7 +1929,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e3791334f59a39b2db648d88.png",
+        "url": "images/tutorials/item-fields-and-methods/22.png",
         "width": 553.33,
         "height": 383.2,
         "relationship": "rId26",
@@ -1938,7 +1938,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c2cd93a0db4b27221d38db2c.gif",
+        "url": "images/tutorials/item-fields-and-methods/23.gif",
         "width": 553.33,
         "height": 401.66,
         "relationship": "rId27",
@@ -1947,7 +1947,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e5b6428d791bdbc433af343e.png",
+        "url": "images/tutorials/item-fields-and-methods/24.png",
         "width": 553.33,
         "height": 336.43,
         "relationship": "rId28",
@@ -1956,7 +1956,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2d3099fecad67df0307a8a6d.gif",
+        "url": "images/tutorials/item-fields-and-methods/25.gif",
         "width": 553.33,
         "height": 382.8,
         "relationship": "rId29",
@@ -1965,7 +1965,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/61098e99e5415b621c2bba8d.png",
+        "url": "images/tutorials/item-fields-and-methods/26.png",
         "width": 365,
         "height": 69.36,
         "relationship": "rId30",
@@ -1974,7 +1974,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1b71d1342717641e0d87e623.png",
+        "url": "images/tutorials/item-fields-and-methods/27.png",
         "width": 181,
         "height": 135,
         "relationship": "rId31",
@@ -1983,7 +1983,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f14d4f565e4dbc0ea291b07f.png",
+        "url": "images/tutorials/item-fields-and-methods/28.png",
         "width": 354,
         "height": 137.67,
         "relationship": "rId32",
@@ -1992,7 +1992,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4a8c82dd82b88a30e949a497.png",
+        "url": "images/tutorials/item-fields-and-methods/29.png",
         "width": 206,
         "height": 154.5,
         "relationship": "rId33",
@@ -2001,7 +2001,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4c58f194e86c5aef77e216c0.png",
+        "url": "images/tutorials/item-fields-and-methods/30.png",
         "width": 553.33,
         "height": 54.44,
         "relationship": "rId34",
@@ -2010,7 +2010,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e9b6a65c31f1cddb9c542714.gif",
+        "url": "images/tutorials/item-fields-and-methods/31.gif",
         "width": 526,
         "height": 405,
         "relationship": "rId35",
@@ -2019,7 +2019,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f3a4a3829faf9e14e419b21e.gif",
+        "url": "images/tutorials/item-fields-and-methods/32.gif",
         "width": 509,
         "height": 354,
         "relationship": "rId36",
@@ -2028,7 +2028,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3779d6eac3b7a5a0edf60686.gif",
+        "url": "images/tutorials/item-fields-and-methods/33.gif",
         "width": 174,
         "height": 174,
         "relationship": "rId37",
@@ -2043,7 +2043,7 @@
     "count": 14,
     "mapping": [
       {
-        "url": "images/tutorials/7a6f68acaa8c870c0596833f.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/01.gif",
         "width": 295,
         "height": 343.26,
         "relationship": "rId5",
@@ -2052,7 +2052,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3c5f06e5b57f0ae61c84d5f4.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/02.gif",
         "width": 391,
         "height": 276.31,
         "relationship": "rId6",
@@ -2061,7 +2061,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d7cc1294fb2c2922af0f5dd7.png",
+        "url": "images/tutorials/projectile-fields-and-methods/03.png",
         "width": 450,
         "height": 366.24,
         "relationship": "rId7",
@@ -2070,7 +2070,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e0abed9bfc93d26b0f965fb8.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/04.gif",
         "width": 448,
         "height": 341.29,
         "relationship": "rId8",
@@ -2079,7 +2079,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b91b3cd2927916be01f44231.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/05.gif",
         "width": 423,
         "height": 396,
         "relationship": "rId9",
@@ -2088,7 +2088,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0abac612a747fb6475547567.png",
+        "url": "images/tutorials/projectile-fields-and-methods/06.png",
         "width": 553.33,
         "height": 260.35,
         "relationship": "rId10",
@@ -2097,7 +2097,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/30b50e94550e108b430eebdd.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/07.gif",
         "width": 292,
         "height": 242,
         "relationship": "rId11",
@@ -2106,7 +2106,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1aa639dd9d4538fd4bf5b623.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/08.gif",
         "width": 314,
         "height": 272,
         "relationship": "rId12",
@@ -2115,7 +2115,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/426ea3267de6ef312f3d89f8.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/09.gif",
         "width": 373,
         "height": 297.96,
         "relationship": "rId13",
@@ -2124,7 +2124,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4b94427db7673eb571ebb3e8.png",
+        "url": "images/tutorials/projectile-fields-and-methods/10.png",
         "width": 553.33,
         "height": 246.68,
         "relationship": "rId14",
@@ -2133,7 +2133,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5f0c11def5967377b43f7d98.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/11.gif",
         "width": 553.33,
         "height": 305.38,
         "relationship": "rId15",
@@ -2142,7 +2142,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/72c1721fcf5c5c01a506f759.png",
+        "url": "images/tutorials/projectile-fields-and-methods/12.png",
         "width": 553.33,
         "height": 250.74,
         "relationship": "rId16",
@@ -2151,7 +2151,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c3cde3363fda786c1f2db762.gif",
+        "url": "images/tutorials/projectile-fields-and-methods/13.gif",
         "width": 484,
         "height": 372.12,
         "relationship": "rId17",
@@ -2160,7 +2160,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5c7d7aec1b944e86d01314f5.png",
+        "url": "images/tutorials/projectile-fields-and-methods/14.png",
         "width": 183,
         "height": 138.09,
         "relationship": "rId18",
@@ -2175,7 +2175,7 @@
     "count": 13,
     "mapping": [
       {
-        "url": "images/tutorials/4fb4388d4696f1ec7a5246f7.png",
+        "url": "images/tutorials/mod-folder-structure/01.png",
         "width": 553.33,
         "height": 324.56,
         "relationship": "rId5",
@@ -2184,7 +2184,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/88a276c66a971d4e295c01ce.png",
+        "url": "images/tutorials/mod-folder-structure/02.png",
         "width": 553.33,
         "height": 266.03,
         "relationship": "rId6",
@@ -2193,7 +2193,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/77a12d6878cfbfb30b47a516.png",
+        "url": "images/tutorials/mod-folder-structure/03.png",
         "width": 240.53,
         "height": 31.42,
         "relationship": "rId7",
@@ -2202,7 +2202,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/68434de34b126502c88d3f3e.png",
+        "url": "images/tutorials/mod-folder-structure/04.png",
         "width": 391,
         "height": 201.25,
         "relationship": "rId8",
@@ -2211,7 +2211,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/71874172fb418d211b3fdb0f.png",
+        "url": "images/tutorials/mod-folder-structure/05.png",
         "width": 173.67,
         "height": 30.28,
         "relationship": "rId9",
@@ -2220,7 +2220,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5542a1195043274effb9a2bb.png",
+        "url": "images/tutorials/mod-folder-structure/06.png",
         "width": 509,
         "height": 207,
         "relationship": "rId10",
@@ -2229,7 +2229,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/79c94b2ab872a8718b311704.png",
+        "url": "images/tutorials/mod-folder-structure/07.png",
         "width": 155.53,
         "height": 33.17,
         "relationship": "rId11",
@@ -2238,7 +2238,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/cf4d5de22a5d3de296035546.png",
+        "url": "images/tutorials/mod-folder-structure/08.png",
         "width": 385,
         "height": 159.95,
         "relationship": "rId12",
@@ -2247,7 +2247,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/04562ead281f0a402d66c56d.png",
+        "url": "images/tutorials/mod-folder-structure/09.png",
         "width": 165,
         "height": 136.95,
         "relationship": "rId13",
@@ -2256,7 +2256,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2e94eadebe58d135e596b0b8.png",
+        "url": "images/tutorials/mod-folder-structure/10.png",
         "width": 240.67,
         "height": 86.89,
         "relationship": "rId14",
@@ -2265,7 +2265,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/de537c21f87cb6df0318ab2c.png",
+        "url": "images/tutorials/mod-folder-structure/11.png",
         "width": 163.8,
         "height": 51.37,
         "relationship": "rId15",
@@ -2274,7 +2274,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/912fe5accdb813c692f2a96e.png",
+        "url": "images/tutorials/mod-folder-structure/12.png",
         "width": 133.13,
         "height": 76.57,
         "relationship": "rId16",
@@ -2283,7 +2283,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/fe7267a9cb86fe947e0021ea.gif",
+        "url": "images/tutorials/mod-folder-structure/13.gif",
         "width": 125,
         "height": 125,
         "relationship": "rId17",
@@ -2298,7 +2298,7 @@
     "count": 30,
     "mapping": [
       {
-        "url": "images/tutorials/6bece619dd5442ddb547b659.png",
+        "url": "images/tutorials/mod-localization/01.png",
         "width": 438,
         "height": 320.04,
         "relationship": "rId5",
@@ -2307,7 +2307,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8d40a2fef387d1b4c9892385.png",
+        "url": "images/tutorials/mod-localization/02.png",
         "width": 553.33,
         "height": 266,
         "relationship": "rId6",
@@ -2316,7 +2316,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2037ba3c2044e0653768eaa6.png",
+        "url": "images/tutorials/mod-localization/03.png",
         "width": 475,
         "height": 383.55,
         "relationship": "rId7",
@@ -2325,7 +2325,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2240337d270cd65633e6831f.png",
+        "url": "images/tutorials/mod-localization/04.png",
         "width": 476,
         "height": 393.37,
         "relationship": "rId8",
@@ -2334,7 +2334,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d837a7785c77772f06105e5b.png",
+        "url": "images/tutorials/mod-localization/05.png",
         "width": 460,
         "height": 376.49,
         "relationship": "rId9",
@@ -2343,7 +2343,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/84098759d3f802b743e0ce60.png",
+        "url": "images/tutorials/mod-localization/06.png",
         "width": 407,
         "height": 328.25,
         "relationship": "rId10",
@@ -2352,7 +2352,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/11c6fb1000f1aed0cc24bb44.png",
+        "url": "images/tutorials/mod-localization/07.png",
         "width": 520,
         "height": 408.4,
         "relationship": "rId11",
@@ -2361,7 +2361,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4d32d5e761c78b0f0e3f1088.png",
+        "url": "images/tutorials/mod-localization/08.png",
         "width": 426,
         "height": 145.81,
         "relationship": "rId12",
@@ -2370,7 +2370,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2632a00afeb2ca11f1bfa232.png",
+        "url": "images/tutorials/mod-localization/09.png",
         "width": 426,
         "height": 159.62,
         "relationship": "rId13",
@@ -2379,7 +2379,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8a97dd738c97cd0e997f2264.png",
+        "url": "images/tutorials/mod-localization/10.png",
         "width": 477,
         "height": 383.84,
         "relationship": "rId14",
@@ -2388,7 +2388,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f9c34dce54011585ae0d4909.png",
+        "url": "images/tutorials/mod-localization/11.png",
         "width": 477,
         "height": 364.96,
         "relationship": "rId15",
@@ -2397,7 +2397,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/0f05a1f02bff4570f2954192.png",
+        "url": "images/tutorials/mod-localization/12.png",
         "width": 260.4,
         "height": 204.28,
         "relationship": "rId16",
@@ -2406,7 +2406,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/45cb06c9c25024ae106c36ba.png",
+        "url": "images/tutorials/mod-localization/13.png",
         "width": 278.53,
         "height": 204.28,
         "relationship": "rId17",
@@ -2415,7 +2415,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7b1a6542bb86abd907eceefe.png",
+        "url": "images/tutorials/mod-localization/14.png",
         "width": 260.54,
         "height": 204.39,
         "relationship": "rId18",
@@ -2424,7 +2424,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4a6d9ffdbd8bc10237aef47b.png",
+        "url": "images/tutorials/mod-localization/15.png",
         "width": 278.39,
         "height": 204.39,
         "relationship": "rId19",
@@ -2433,7 +2433,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3bb32edab29c374041333bec.png",
+        "url": "images/tutorials/mod-localization/16.png",
         "width": 216,
         "height": 300,
         "relationship": "rId20",
@@ -2442,7 +2442,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8b792a049bfba1e8b513455b.png",
+        "url": "images/tutorials/mod-localization/17.png",
         "width": 530,
         "height": 119,
         "relationship": "rId21",
@@ -2451,7 +2451,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f53cca86ad4e0a599154dc4e.png",
+        "url": "images/tutorials/mod-localization/18.png",
         "width": 199,
         "height": 48.46,
         "relationship": "rId22",
@@ -2460,7 +2460,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7dd6ae20e4cbab61ae6a7021.webp",
+        "url": "images/tutorials/mod-localization/19.webp",
         "width": 30,
         "height": 30,
         "relationship": "rId23",
@@ -2469,7 +2469,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/68d9d03178c31ac690607ce3.webp",
+        "url": "images/tutorials/mod-localization/20.webp",
         "width": 20.88,
         "height": 20.88,
         "relationship": "rId24",
@@ -2478,7 +2478,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/68d9d03178c31ac690607ce3.webp",
+        "url": "images/tutorials/mod-localization/20.webp",
         "width": 20.88,
         "height": 20.88,
         "relationship": "rId25",
@@ -2487,7 +2487,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/fcbc18fb46ea756642a2b6b5.webp",
+        "url": "images/tutorials/mod-localization/22.webp",
         "width": 20.88,
         "height": 20.88,
         "relationship": "rId26",
@@ -2496,7 +2496,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/fcbc18fb46ea756642a2b6b5.webp",
+        "url": "images/tutorials/mod-localization/22.webp",
         "width": 20.88,
         "height": 20.88,
         "relationship": "rId26",
@@ -2505,7 +2505,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/109e0515cb27bf76c68747ac.webp",
+        "url": "images/tutorials/mod-localization/24.webp",
         "width": 20.88,
         "height": 20.88,
         "relationship": "rId27",
@@ -2514,7 +2514,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/141c9af1d978e25972217d2a.webp",
+        "url": "images/tutorials/mod-localization/25.webp",
         "width": 20.28,
         "height": 20.28,
         "relationship": "rId28",
@@ -2523,7 +2523,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/109e0515cb27bf76c68747ac.webp",
+        "url": "images/tutorials/mod-localization/24.webp",
         "width": 20.28,
         "height": 20.28,
         "relationship": "rId27",
@@ -2532,7 +2532,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/141c9af1d978e25972217d2a.webp",
+        "url": "images/tutorials/mod-localization/25.webp",
         "width": 20.28,
         "height": 20.28,
         "relationship": "rId28",
@@ -2541,7 +2541,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/57bfccf2b248a38b00a0db47.webp",
+        "url": "images/tutorials/mod-localization/28.webp",
         "width": 20.28,
         "height": 20.28,
         "relationship": "rId29",
@@ -2550,7 +2550,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7dd6ae20e4cbab61ae6a7021.webp",
+        "url": "images/tutorials/mod-localization/19.webp",
         "width": 20.28,
         "height": 20.28,
         "relationship": "rId30",
@@ -2559,7 +2559,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/425bd8b5f37c0987f4119427.webp",
+        "url": "images/tutorials/mod-localization/30.webp",
         "width": 30,
         "height": 30,
         "relationship": "rId31",
@@ -2574,7 +2574,7 @@
     "count": 3,
     "mapping": [
       {
-        "url": "images/tutorials/939df6b3989f3043c38de93b.png",
+        "url": "images/tutorials/staff-weapons/01.png",
         "width": 44,
         "height": 42,
         "relationship": "rId6",
@@ -2583,7 +2583,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/474a163b898d9221e95d1fa8.gif",
+        "url": "images/tutorials/staff-weapons/02.gif",
         "width": 353,
         "height": 230,
         "relationship": "rId7",
@@ -2592,7 +2592,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/61be8db65c7c3ca75e97662f.png",
+        "url": "images/tutorials/staff-weapons/03.png",
         "width": 302,
         "height": 225,
         "relationship": "rId8",
@@ -2607,7 +2607,7 @@
     "count": 9,
     "mapping": [
       {
-        "url": "images/tutorials/ac24baf4437625987b9f422f.png",
+        "url": "images/tutorials/first-mod/01.png",
         "width": 553.33,
         "height": 442.36,
         "relationship": "rId5",
@@ -2616,7 +2616,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a01d5ea7a56a2c255e06eb5d.png",
+        "url": "images/tutorials/first-mod/02.png",
         "width": 553.33,
         "height": 620.85,
         "relationship": "rId6",
@@ -2625,7 +2625,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2d27ac83d471a4b3a493af0d.png",
+        "url": "images/tutorials/first-mod/03.png",
         "width": 553.33,
         "height": 575.19,
         "relationship": "rId7",
@@ -2634,7 +2634,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5303dee3ccde039c2bbb8232.jpeg",
+        "url": "images/tutorials/first-mod/04.jpeg",
         "width": 275,
         "height": 103.89,
         "relationship": "rId8",
@@ -2643,7 +2643,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/383f56d04497d6c7cef37303.png",
+        "url": "images/tutorials/first-mod/05.png",
         "width": 553.33,
         "height": 586.53,
         "relationship": "rId9",
@@ -2652,7 +2652,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1299442467156acf63729348.png",
+        "url": "images/tutorials/first-mod/06.png",
         "width": 553.33,
         "height": 307.02,
         "relationship": "rId10",
@@ -2661,7 +2661,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1c2d53bf135c5217ca4a185a.png",
+        "url": "images/tutorials/first-mod/07.png",
         "width": 553.33,
         "height": 243.47,
         "relationship": "rId11",
@@ -2670,7 +2670,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f08c182e41a26ece973ad8cb.png",
+        "url": "images/tutorials/first-mod/08.png",
         "width": 553.33,
         "height": 268.08,
         "relationship": "rId12",
@@ -2679,7 +2679,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a57b5d3117fba10fc58628fc.png",
+        "url": "images/tutorials/first-mod/09.png",
         "width": 396,
         "height": 341,
         "relationship": "rId13",
@@ -2694,7 +2694,7 @@
     "count": 14,
     "mapping": [
       {
-        "url": "images/tutorials/dc38fb572d2b728728d6800d.png",
+        "url": "images/tutorials/first-gun/01.png",
         "width": 553.33,
         "height": 188.43,
         "relationship": "rId5",
@@ -2703,7 +2703,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c9c8f65241e23aa3b52cd901.png",
+        "url": "images/tutorials/first-gun/02.png",
         "width": 553.33,
         "height": 223.04,
         "relationship": "rId6",
@@ -2712,7 +2712,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ee721aaa31086abbe7b1947c.png",
+        "url": "images/tutorials/first-gun/03.png",
         "width": 512,
         "height": 337,
         "relationship": "rId7",
@@ -2721,7 +2721,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e6e653af4115178db2104a34.png",
+        "url": "images/tutorials/first-gun/04.png",
         "width": 295,
         "height": 75,
         "relationship": "rId8",
@@ -2730,7 +2730,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/06929cd5218faf24e2e86048.png",
+        "url": "images/tutorials/first-gun/05.png",
         "width": 223.32,
         "height": 154.61,
         "relationship": "rId9",
@@ -2739,7 +2739,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3885cfc949d78586683f67d4.png",
+        "url": "images/tutorials/first-gun/06.png",
         "width": 315.61,
         "height": 154.61,
         "relationship": "rId10",
@@ -2748,7 +2748,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/adeebef3fd690712f2d43a50.png",
+        "url": "images/tutorials/first-gun/07.png",
         "width": 252,
         "height": 105.72,
         "relationship": "rId11",
@@ -2757,7 +2757,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8d07cec768e5bc0802a8db2b.png",
+        "url": "images/tutorials/first-gun/08.png",
         "width": 483,
         "height": 467,
         "relationship": "rId12",
@@ -2766,7 +2766,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/32e5316700ed4fc01a6ead43.png",
+        "url": "images/tutorials/first-gun/09.png",
         "width": 42,
         "height": 30,
         "relationship": "rId13",
@@ -2775,7 +2775,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/02280127803d1080772a8725.png",
+        "url": "images/tutorials/first-gun/10.png",
         "width": 279,
         "height": 181,
         "relationship": "rId14",
@@ -2784,7 +2784,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8839d547ace2d4b22e3e3c24.gif",
+        "url": "images/tutorials/first-gun/11.gif",
         "width": 549,
         "height": 382,
         "relationship": "rId15",
@@ -2793,7 +2793,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/46384c88bed1413b1bcbc2ec.gif",
+        "url": "images/tutorials/first-gun/12.gif",
         "width": 553.33,
         "height": 358.34,
         "relationship": "rId16",
@@ -2802,7 +2802,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/40cb08428db57b25293c69f6.png",
+        "url": "images/tutorials/first-gun/13.png",
         "width": 410,
         "height": 112,
         "relationship": "rId17",
@@ -2811,7 +2811,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/26a1b27712490ea93b07109d.gif",
+        "url": "images/tutorials/first-gun/14.gif",
         "width": 553.33,
         "height": 376.97,
         "relationship": "rId18",
@@ -2831,7 +2831,7 @@
     "count": 7,
     "mapping": [
       {
-        "url": "images/tutorials/4526a3fefa27e5bf7d6d09ac.png",
+        "url": "images/tutorials/simple-buff/01.png",
         "width": 177.24,
         "height": 177.24,
         "relationship": "rId5",
@@ -2840,7 +2840,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/84a66738895aa29b204e6ba1.png",
+        "url": "images/tutorials/simple-buff/02.png",
         "width": 177.24,
         "height": 177.24,
         "relationship": "rId6",
@@ -2849,7 +2849,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1c917f489aef797c292d4b7b.png",
+        "url": "images/tutorials/simple-buff/03.png",
         "width": 177.24,
         "height": 177.24,
         "relationship": "rId7",
@@ -2858,7 +2858,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/220913130d474f87809b0690.png",
+        "url": "images/tutorials/simple-buff/04.png",
         "width": 299,
         "height": 145,
         "relationship": "rId8",
@@ -2867,7 +2867,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/97ad169863a54c2c931a49fc.gif",
+        "url": "images/tutorials/simple-buff/05.gif",
         "width": 514,
         "height": 381,
         "relationship": "rId10",
@@ -2876,7 +2876,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e5e8370db7d1cfcecc6d3165.gif",
+        "url": "images/tutorials/simple-buff/06.gif",
         "width": 443,
         "height": 294,
         "relationship": "rId11",
@@ -2885,7 +2885,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f1380be1216b528781c9ea3a.gif",
+        "url": "images/tutorials/simple-buff/07.gif",
         "width": 500,
         "height": 222.13,
         "relationship": "rId12",
@@ -2900,7 +2900,7 @@
     "count": 5,
     "mapping": [
       {
-        "url": "images/tutorials/fedaf83057bd1a1598efb83c.png",
+        "url": "images/tutorials/simple-npc-and-ai-cloning/01.png",
         "width": 161,
         "height": 102,
         "relationship": "rId5",
@@ -2909,7 +2909,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/01bc194d178906a6f0d76386.png",
+        "url": "images/tutorials/simple-npc-and-ai-cloning/02.png",
         "width": 43,
         "height": 158.77,
         "relationship": "rId6",
@@ -2918,7 +2918,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8041333710bd5864aa670fa9.png",
+        "url": "images/tutorials/simple-npc-and-ai-cloning/03.png",
         "width": 294,
         "height": 162,
         "relationship": "rId7",
@@ -2927,7 +2927,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/687bd31a6be302fcbcecf811.gif",
+        "url": "images/tutorials/simple-npc-and-ai-cloning/04.gif",
         "width": 454,
         "height": 309,
         "relationship": "rId8",
@@ -2936,7 +2936,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9b426c4418818a30a08cf115.png",
+        "url": "images/tutorials/simple-npc-and-ai-cloning/05.png",
         "width": 423,
         "height": 1440.84,
         "relationship": "rId9",
@@ -2951,7 +2951,7 @@
     "count": 25,
     "mapping": [
       {
-        "url": "images/tutorials/05084687a901d2ad6e41b225.png",
+        "url": "images/tutorials/simple-projectile/01.png",
         "width": 397,
         "height": 325,
         "relationship": "rId5",
@@ -2960,7 +2960,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/25c8a032f854a65e131ba9f8.png",
+        "url": "images/tutorials/simple-projectile/02.png",
         "width": 18,
         "height": 41.14,
         "relationship": "rId6",
@@ -2969,7 +2969,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/c14833c26de093a6681f019a.png",
+        "url": "images/tutorials/simple-projectile/03.png",
         "width": 290,
         "height": 161,
         "relationship": "rId7",
@@ -2978,7 +2978,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a884d4cee8b5213048c307ac.png",
+        "url": "images/tutorials/simple-projectile/04.png",
         "width": 553.33,
         "height": 350.72,
         "relationship": "rId8",
@@ -2987,7 +2987,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/e4bbe36be4ef5ea254326d05.png",
+        "url": "images/tutorials/simple-projectile/05.png",
         "width": 337,
         "height": 61,
         "relationship": "rId9",
@@ -2996,7 +2996,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/602621da780870610b5bc5ef.png",
+        "url": "images/tutorials/simple-projectile/06.png",
         "width": 331.04,
         "height": 399.49,
         "relationship": "rId10",
@@ -3005,7 +3005,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/614e929c46f4ba08039dcbc3.png",
+        "url": "images/tutorials/simple-projectile/07.png",
         "width": 207.9,
         "height": 399.49,
         "relationship": "rId11",
@@ -3014,7 +3014,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/bd5d1e162d66fe4c1d2b73c2.png",
+        "url": "images/tutorials/simple-projectile/08.png",
         "width": 262,
         "height": 123.87,
         "relationship": "rId12",
@@ -3023,7 +3023,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4c69a95cf2d509a0ed981b06.png",
+        "url": "images/tutorials/simple-projectile/09.png",
         "width": 379,
         "height": 61,
         "relationship": "rId13",
@@ -3032,7 +3032,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/5615e16262c90bcd1ea64dac.png",
+        "url": "images/tutorials/simple-projectile/10.png",
         "width": 508,
         "height": 35.08,
         "relationship": "rId14",
@@ -3041,7 +3041,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/9cbe3b0ddb6037cf40ee87e9.png",
+        "url": "images/tutorials/simple-projectile/11.png",
         "width": 498,
         "height": 40.13,
         "relationship": "rId15",
@@ -3050,7 +3050,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/255255856b8d00c6272ec046.png",
+        "url": "images/tutorials/simple-projectile/12.png",
         "width": 516,
         "height": 39.35,
         "relationship": "rId16",
@@ -3059,7 +3059,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/679e6292559c05b0215109ef.png",
+        "url": "images/tutorials/simple-projectile/13.png",
         "width": 356,
         "height": 34.68,
         "relationship": "rId17",
@@ -3068,7 +3068,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/45332c7b43cc17002bc121dd.png",
+        "url": "images/tutorials/simple-projectile/14.png",
         "width": 394,
         "height": 47.66,
         "relationship": "rId18",
@@ -3077,7 +3077,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/7be974a486b491cc24265236.png",
+        "url": "images/tutorials/simple-projectile/15.png",
         "width": 410,
         "height": 40.12,
         "relationship": "rId19",
@@ -3086,7 +3086,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f532b4a2be72c9f2b8d723a7.png",
+        "url": "images/tutorials/simple-projectile/16.png",
         "width": 521,
         "height": 35.23,
         "relationship": "rId20",
@@ -3095,7 +3095,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/690bc584586313be7a2e2d7e.png",
+        "url": "images/tutorials/simple-projectile/17.png",
         "width": 542,
         "height": 270,
         "relationship": "rId21",
@@ -3104,7 +3104,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/8f1db32970e0d2eb9a9da591.gif",
+        "url": "images/tutorials/simple-projectile/18.gif",
         "width": 553.33,
         "height": 309.37,
         "relationship": "rId22",
@@ -3113,7 +3113,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/4685ba87a69d236f0793964b.gif",
+        "url": "images/tutorials/simple-projectile/19.gif",
         "width": 553.33,
         "height": 410.33,
         "relationship": "rId23",
@@ -3122,7 +3122,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d34a8b3d14603f7e7dee1406.gif",
+        "url": "images/tutorials/simple-projectile/20.gif",
         "width": 553.33,
         "height": 333.96,
         "relationship": "rId24",
@@ -3131,7 +3131,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/6e66809b7ae0c83d2b5cc405.gif",
+        "url": "images/tutorials/simple-projectile/21.gif",
         "width": 553.33,
         "height": 307.73,
         "relationship": "rId25",
@@ -3140,7 +3140,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/63954ca4f00a004b1db37bc8.gif",
+        "url": "images/tutorials/simple-projectile/22.gif",
         "width": 553.33,
         "height": 334.06,
         "relationship": "rId26",
@@ -3149,7 +3149,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ff6fb5b806cb211184289727.gif",
+        "url": "images/tutorials/simple-projectile/23.gif",
         "width": 553.33,
         "height": 314.55,
         "relationship": "rId27",
@@ -3158,7 +3158,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/2e31b230d10aa6077de20b36.gif",
+        "url": "images/tutorials/simple-projectile/24.gif",
         "width": 553.33,
         "height": 314.09,
         "relationship": "rId28",
@@ -3167,7 +3167,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3fbcce5db95767b2e9ebb3bd.gif",
+        "url": "images/tutorials/simple-projectile/25.gif",
         "width": 74,
         "height": 74,
         "relationship": "rId29",
@@ -3182,7 +3182,7 @@
     "count": 3,
     "mapping": [
       {
-        "url": "images/tutorials/854cd20e44bfc256a036c962.gif",
+        "url": "images/tutorials/simple-drawing/01.gif",
         "width": 553.33,
         "height": 430.53,
         "relationship": "rId5",
@@ -3191,7 +3191,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a28ec0f56ea82653aba6e8f6.png",
+        "url": "images/tutorials/simple-drawing/02.png",
         "width": 553.33,
         "height": 340.17,
         "relationship": "rId6",
@@ -3200,7 +3200,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/ce636081a9fe607f6ba9f05f.png",
+        "url": "images/tutorials/simple-drawing/03.png",
         "width": 553.33,
         "height": 340.91,
         "relationship": "rId7",
@@ -3215,7 +3215,7 @@
     "count": 6,
     "mapping": [
       {
-        "url": "images/tutorials/104fa16748da001bbb405459.png",
+        "url": "images/tutorials/custom-potions/01.png",
         "width": 20,
         "height": 26,
         "relationship": "rId7",
@@ -3224,7 +3224,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/03a0504787359c981686a132.png",
+        "url": "images/tutorials/custom-potions/02.png",
         "width": 300,
         "height": 163,
         "relationship": "rId8",
@@ -3233,7 +3233,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/d607e99ea7184c09af70a647.gif",
+        "url": "images/tutorials/custom-potions/03.gif",
         "width": 458,
         "height": 174.85,
         "relationship": "rId9",
@@ -3242,7 +3242,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/66d05f1b320412b87160c81f.gif",
+        "url": "images/tutorials/custom-potions/04.gif",
         "width": 474,
         "height": 180.96,
         "relationship": "rId10",
@@ -3251,7 +3251,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/b91cf5e9a42ceadbbcf99562.gif",
+        "url": "images/tutorials/custom-potions/05.gif",
         "width": 553.33,
         "height": 342.37,
         "relationship": "rId12",
@@ -3260,7 +3260,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/078a2d2d0fb53ea50421cab2.gif",
+        "url": "images/tutorials/custom-potions/06.gif",
         "width": 192,
         "height": 192,
         "relationship": "rId13",
@@ -3275,7 +3275,7 @@
     "count": 10,
     "mapping": [
       {
-        "url": "images/tutorials/db243c2db2e8966d1f7c2acd.png",
+        "url": "images/tutorials/golf-clubs/01.png",
         "width": 128.23,
         "height": 115.94,
         "relationship": "rId5",
@@ -3284,7 +3284,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1a648125e91e8b1f3c06f8e8.png",
+        "url": "images/tutorials/golf-clubs/02.png",
         "width": 139.83,
         "height": 115.94,
         "relationship": "rId6",
@@ -3293,7 +3293,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/89f19f15c41878b58688f091.png",
+        "url": "images/tutorials/golf-clubs/03.png",
         "width": 128.23,
         "height": 115.94,
         "relationship": "rId7",
@@ -3302,7 +3302,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1f11d989030a9ccd8c5f251a.png",
+        "url": "images/tutorials/golf-clubs/04.png",
         "width": 128.23,
         "height": 115.94,
         "relationship": "rId8",
@@ -3311,7 +3311,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1c19b4872a98be25224b33af.png",
+        "url": "images/tutorials/golf-clubs/05.png",
         "width": 486,
         "height": 300,
         "relationship": "rId9",
@@ -3320,7 +3320,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/a2931496c42e8c00375c9c77.png",
+        "url": "images/tutorials/golf-clubs/06.png",
         "width": 333.6,
         "height": 81.66,
         "relationship": "rId10",
@@ -3329,7 +3329,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/3456db6a75e11bf668b1b454.png",
+        "url": "images/tutorials/golf-clubs/07.png",
         "width": 205.34,
         "height": 81.66,
         "relationship": "rId11",
@@ -3338,7 +3338,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/1bc425cb35b28679602f0430.png",
+        "url": "images/tutorials/golf-clubs/08.png",
         "width": 553.33,
         "height": 113.75,
         "relationship": "rId12",
@@ -3347,7 +3347,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/abf2a5621f5cca143509831e.png",
+        "url": "images/tutorials/golf-clubs/09.png",
         "width": 525,
         "height": 253,
         "relationship": "rId13",
@@ -3356,7 +3356,7 @@
         "text": ""
       },
       {
-        "url": "images/tutorials/f844983e4c50112371c62a6b.png",
+        "url": "images/tutorials/golf-clubs/10.png",
         "width": 94,
         "height": 94,
         "relationship": "rId14",

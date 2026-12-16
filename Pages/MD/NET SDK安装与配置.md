@@ -32,7 +32,7 @@
 
 
 
-![图片](images/tutorials/edf14ac5c4524253e5563c56.png)
+![图片](images/tutorials/dotnet-sdk-setup/01.png)
 
 你可能会好奇，为什么 **.NET SDK** 有一堆不同后缀的安装包。很多新手看到这些就懵了，不知道自己的电脑该下哪个。这里简单解释一下：
 
@@ -46,7 +46,7 @@
 
 大部分 **Windows 10 / Windows 11** 无脑选择**x64**即可
 
-![图片](images/tutorials/1d6844d9c77e74f6f7fcf270.png)
+![图片](images/tutorials/dotnet-sdk-setup/02.png)
 
 下载完成以后，我们点击安装，还是一样的，允许修改，同意协议。
 
@@ -66,7 +66,7 @@ dotnet --list-sdks
 
 [https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)
 
-![图片](images/tutorials/df72b6dfae05ac97703ee34a.png)
+![图片](images/tutorials/dotnet-sdk-setup/03.png)
 
 
 
@@ -82,7 +82,7 @@ dotnet --list-sdks
 dotnet --list-sdks
 ```
 
-![图片](images/tutorials/af563135f3a01e2a3f89af74.png)
+![图片](images/tutorials/dotnet-sdk-setup/04.png)
 
 
 

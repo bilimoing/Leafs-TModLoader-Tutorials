@@ -26,9 +26,9 @@ jobs:
         run: dotnet workload install wasm-tools
       - name: 配置 Pages
         uses: actions/configure-pages@v5
-      - name: 校验评论数据与投稿解析
+      - name: 校验评论数据、投稿解析与教程图片
         run: |
-          node --test scripts/comments.test.cjs scripts/comment-workflow.test.cjs scripts/performance.test.cjs
+          node --test scripts/comments.test.cjs scripts/comment-workflow.test.cjs scripts/performance.test.cjs scripts/tutorial-images.test.cjs
           node scripts/comments.cjs
       - name: 清理上次发布输出
         run: rm -rf release

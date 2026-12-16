@@ -66,12 +66,12 @@
 
 在创建 **buff** 之前，我们需要在我们的**Content**文件夹下新建一个文件夹，并且起名为**buffs**，然后在这个文件夹内新建一个**cs文件**，随便起一个名字（我这里使用**Demobuff**你们随意）作为文件名。
 
-|![图片](images/tutorials/4526a3fefa27e5bf7d6d09ac.png)|![图片](images/tutorials/84a66738895aa29b204e6ba1.png)|![图片](images/tutorials/1c917f489aef797c292d4b7b.png)|
+|![图片](images/tutorials/simple-buff/01.png)|![图片](images/tutorials/simple-buff/02.png)|![图片](images/tutorials/simple-buff/03.png)|
 |---|---|---|
 
 当然，**buff**也需要一张贴图来显示游戏里的形象，如果你没有准备贴图也没关系，教程这边给大家提供了一些贴图，大家可以下载使用。
 
-![图片](images/tutorials/220913130d474f87809b0690.png)
+![图片](images/tutorials/simple-buff/04.png)
 
 然后我们将 **buff** 贴图放入其中，并保证**图片名，类名，文件名**一致。
 
@@ -568,7 +568,7 @@ public override void Update(NPC npc, ref int buffIndex)
 
 NPC的代码，比起玩家相对来说简单的多。而且npc有自带的死亡检测 `npc.checkDead();` 不需要我们来操心。现在我们粘贴代码进入游戏：
 
-![图片](images/tutorials/97ad169863a54c2c931a49fc.gif)
+![图片](images/tutorials/simple-buff/05.gif)
 
 不赖嘛
 
@@ -614,7 +614,7 @@ Lighting.AddLight(npc.Center, new Vector3(0f, 0.75f, 0f) * 2);
 
 现在我们粘贴代码进入游戏：
 
-![图片](images/tutorials/e5e8370db7d1cfcecc6d3165.gif)
+![图片](images/tutorials/simple-buff/06.gif)
 
 ~~*神秘绿头人*~~
 
@@ -658,7 +658,7 @@ public override void Update(Player player, ref int buffIndex)
 
 现在我们粘贴代码进入游戏：
 
-![图片](images/tutorials/f1380be1216b528781c9ea3a.gif)
+![图片](images/tutorials/simple-buff/07.gif)
 
 ~~谁家法狗~~
 

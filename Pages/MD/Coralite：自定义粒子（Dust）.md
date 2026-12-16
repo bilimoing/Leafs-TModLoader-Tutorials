@@ -12,13 +12,13 @@
 
 本次教程中所使用到的粒子贴图是长这个样子的↓↓↓↓↓
 
-![图片](images/tutorials/a7decd37b9a128978e6fe761.png)
+![图片](images/tutorials/custom-dust/01.png)
 
 # 创建一个 ModDust
 
 就和创建物品、弹幕或者其他东西那样，在`Content`里新建一个文件夹并且起名为`Dusts`，然后在这个文件夹内新建一个`cs文件`，随便起一个名字（我这里使用`DemoDust`你们随意）作为文件名。然后将贴图放入其中，并保证 **图片名，类名，文件名** 一致。
 
-![图片](images/tutorials/e8388b7ab8c4205e8ae70fc8.png)
+![图片](images/tutorials/custom-dust/02.png)
 
 之后创建一个公开类写下你的类名，再继承一下 `ModDust`：
 
@@ -102,7 +102,7 @@ Dust.NewDustPerfect(Main.MouseWorld, ModContent.DustType<DemoDust>(), Scale: 2);
 
 接下来进入游戏来看看效果吧！
 
-![图片](images/tutorials/7420ed5dee48e4b54f710eca.gif)
+![图片](images/tutorials/custom-dust/03.gif)
 
 看上去，似乎旋转中心不太对劲？这是因为原版默认粒子是 8×8 大小的，旋转中心写死在了 (4, 4)。对于这个问题，我们可以重写 `PreDraw` 自己绘制来解决。
 
@@ -130,7 +130,7 @@ public override bool PreDraw(Dust dust)
 
 再进入到游戏内就可以发现粒子现在能够正常地自转了。
 
-![图片](images/tutorials/97e5ef2c98397871486ef3a5.gif)
+![图片](images/tutorials/custom-dust/04.gif)
 
 ---
 
@@ -138,11 +138,11 @@ public override bool PreDraw(Dust dust)
 
 一个粒子就这样原地旋转似乎是有些太单调了，于是在这里来做一下特殊的效果吧！
 
-![图片](images/tutorials/b507177cab4c2fa29e26bd05.gif)
+![图片](images/tutorials/custom-dust/05.gif)
 
 原版的部分粒子是能够和物块产生一些互动的效果的，比如雪粒子让我们来看看源码是怎么写的.....
 
-![图片](images/tutorials/7e9d17406fe6b369fc77d3d0.png)
+![图片](images/tutorials/custom-dust/06.png)
 
 ~~（嗯，肥肠不错，抄过来）~~
 
@@ -216,7 +216,7 @@ public override bool Update(Dust dust)
 
 好的，现在我们进入游戏看一下效果叭\~
 
-![图片](images/tutorials/912b69424592a3a9d1c97e1e.gif)
+![图片](images/tutorials/custom-dust/07.gif)
 
 虽然看着略显奇怪，但大体上没问题。
 
@@ -264,7 +264,7 @@ dust.customData = player; // 这个 player 是 Shoot 提供的
 
 进入游戏查看效果，如下。
 
-![图片](images/tutorials/08944cbcd31318db787e60a5.gif)
+![图片](images/tutorials/custom-dust/08.gif)
 
 ~~*（非常好效果，使我的子弹左转）*~~
 
@@ -274,17 +274,17 @@ dust.customData = player; // 这个 player 是 Shoot 提供的
 
 `ModDust` 里的 `Texture` 属性直接给它重写赋值成 `null` 的话，就会让这个粒子使用原版的粒子贴图。
 
-![图片](images/tutorials/1e828987379d5fae7b6ded83.png)
+![图片](images/tutorials/custom-dust/09.png)
 
 *来自 TML 的 Wiki 教程里的图*
 
 使用 `ChildSafety.SafeDust` 可以判断这个粒子是否是个血腥的粒子，为 `false` 的话就会在更新中将它变为云的粒子，或者直接让它 `active` 变为 `false`，源码里是这样写的。
 
-![图片](images/tutorials/462e12d38379f613cacf68ba.png)
+![图片](images/tutorials/custom-dust/10.png)
 
-![图片](images/tutorials/e3ff7bb2ca75a306ed869e53.png)
+![图片](images/tutorials/custom-dust/11.png)
 
-![图片](images/tutorials/4974c22b7f94edcb3a304c46.gif)
+![图片](images/tutorials/custom-dust/12.gif)
 
 \~乖宝宝模式\~
 
@@ -312,7 +312,7 @@ dust.customData = player; // 这个 player 是 Shoot 提供的
 
 试试来写一个带拖尾的粒子！
 
-![图片](images/tutorials/6cfe98a78757e217146b3914.gif)
+![图片](images/tutorials/custom-dust/13.gif)
 
 看着还挺酷炫。如果有兴趣可以试着自己钻研一下，主要内容其实都是绘制，和粒子什么的已经关系不大了。这里的拖尾使用的是一张黑底的灰度图。
 

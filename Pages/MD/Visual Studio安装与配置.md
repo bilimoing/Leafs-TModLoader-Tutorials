@@ -32,11 +32,11 @@
 
 
 
-![图片](images/tutorials/253facce8c45ec891837c295.png)
+![图片](images/tutorials/visual-studio-setup/01.png)
 
 打开官网以后，我们会看到这个页面，不要点击那个免费下载，点击免费下载下面那个浏览所有版本的按钮。
 
-![图片](images/tutorials/2bb564fda0d3343eee9e5334.png)
+![图片](images/tutorials/visual-studio-setup/02.png)
 
 点完以后我们会来到第2个页面，此时，会弹出三个版本让我们选择，我们选择第一个 **Community** 版本进行下载。
 
@@ -50,7 +50,7 @@ Visual Studio主要有三个版本：**Community（社区版）、Professional�
 
 
 
-![图片](images/tutorials/8f161b254dfa34abb56b0f15.png)
+![图片](images/tutorials/visual-studio-setup/03.png)
 
 
 

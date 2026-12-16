@@ -34,7 +34,7 @@
 
 我们在之前的模板剑里设置个**Item.scale = 2;** 看看：
 
-![图片](images/tutorials/d871315b97cc4c5d5ea75916.gif)
+![图片](images/tutorials/item-fields-and-methods/01.gif)
 
 ~~*哇奥，变大了*~~。
 
@@ -76,7 +76,7 @@ Item.UseSound = new SoundStyle("你的模组内部名/放音效的文件夹/音�
 
 我们试着在之前的模板剑里设置个**Item.channel = true;** 看看：
 
-![图片](images/tutorials/d69e55dabef871c1b0c193ed.gif)
+![图片](images/tutorials/item-fields-and-methods/02.gif)
 
 
 
@@ -206,7 +206,7 @@ Item.UseSound = new SoundStyle("你的模组内部名/放音效的文件夹/音�
 
 我们试着在之前的枪里设置个**Item.color = new Color(255,0,0,0);**看看：
 
-|![图片](images/tutorials/88687f27b403870ff3d389e9.png)|![图片](images/tutorials/39cf872b5f6f022226d51187.png)|
+|![图片](images/tutorials/item-fields-and-methods/03.png)|![图片](images/tutorials/item-fields-and-methods/04.png)|
 |---|---|
 
 *不赖，看着像是猩红风格的武器。*
@@ -310,11 +310,11 @@ Item.color = Color.Transparent;          // 色调（乘法混合，滤镜效果
 
 在之前的教程中，我们已经使用过**Item的SetDefaults()，AddRecipes()和buyPrice()。**对**Item**的方法已经有了一些认知。....什么？你说你不记得用过**buyPrice()**？请看图
 
-![图片](images/tutorials/f82e57c45c9ba28fe2540850.png)
+![图片](images/tutorials/item-fields-and-methods/05.png)
 
 模板剑和模板枪里都出现过
 
-![图片](images/tutorials/51719adb5c107b68316ae664.gif)
+![图片](images/tutorials/item-fields-and-methods/06.gif)
 
 没错，我们介绍的第1个方法就是....
 
@@ -322,7 +322,7 @@ Item.color = Color.Transparent;          // 色调（乘法混合，滤镜效果
 
 **这个方法是 Item 里的静态工具方法，专门用于把各种货币单位（铂金、金币、银币、铜币）换算成“铜币总数”。**
 
-![图片](images/tutorials/a0335528707a72a7d2356802.png)
+![图片](images/tutorials/item-fields-and-methods/07.png)
 
 它需要我们提供四个**int参数**对应着**（铂金、金币、银币、铜币）**
 
@@ -344,7 +344,7 @@ Item.color = Color.Transparent;          // 色调（乘法混合，滤镜效果
 
 **这个方法是 Item 里的无返回值方法，在计算武器（面板上的）最终伤害时被调用，可以允许根据玩家状态动态调整伤害。后面介绍的方法都是实例方法，不再重复叙述。**
 
-![图片](images/tutorials/adf48102b74defbf0d7ccdf1.png)
+![图片](images/tutorials/item-fields-and-methods/08.png)
 
 **它为我们提供了两个参数Player（玩家角色）和StatModifier（伤害计算结构体）**
 
@@ -384,23 +384,23 @@ public override void ModifyWeaponDamage(Player player, ref StatModifier damage)
 
 然后我们进入游戏扣个血。
 
-![图片](images/tutorials/eb43f330dad5d1d720113a20.png)
+![图片](images/tutorials/item-fields-and-methods/09.png)
 
-![图片](images/tutorials/8adb782d3372a1f10517688a.png)
+![图片](images/tutorials/item-fields-and-methods/10.png)
 
 
 
 可以看到代码成功运行。我们之前提过**StatModifier 直接加算**的话会出问题。现在我们试试。
 
-![图片](images/tutorials/60b432ec36d4a54726234be6.png)
+![图片](images/tutorials/item-fields-and-methods/11.png)
 
-![图片](images/tutorials/40f2b3dfcf7bd4925cd75e5e.png)
+![图片](images/tutorials/item-fields-and-methods/12.png)
 
 
 
 看吧，数值完全错位。那么我们想要给武器增加固定数值，该怎么写呢？
 
-![图片](images/tutorials/0b2562c4abb1bf1356aaa648.png)
+![图片](images/tutorials/item-fields-and-methods/13.png)
 
 其实我们只需要在这个结构体后面加个点，就能够看到它为我们提供的字段了。
 
@@ -426,7 +426,7 @@ public override void ModifyWeaponDamage(Player player, ref StatModifier damage)
 
 这个方法是 **Item** 里的**无返回值的方法**，在计算**武器（面板上的）最终暴击率**时被调用，可以允许根据玩家状态动态调整暴击率。
 
-![图片](images/tutorials/71ffb98cf584558996cb1e82.png)
+![图片](images/tutorials/item-fields-and-methods/14.png)
 
 **它为我们提供了两个参数Player（玩家角色）和float（暴击率）**
 
@@ -444,7 +444,7 @@ public override void ModifyWeaponDamage(Player player, ref StatModifier damage)
 
 **这个方法是 Item 里的无返回值方法，在武器弹幕发射前被执行一次，用于调整射击参数。**
 
-![图片](images/tutorials/5d3883ee048a307de47d4d7d.png)
+![图片](images/tutorials/item-fields-and-methods/15.png)
 
 **它为我们提供了6个参数**
 
@@ -494,9 +494,9 @@ public override void ModifyWeaponDamage(Player player, ref StatModifier damage)
 
 
 
-![图片](images/tutorials/8530251d40c3b8441e641aa9.png)
+![图片](images/tutorials/item-fields-and-methods/16.png)
 
-![图片](images/tutorials/a3adc055ee835fa882104248.gif)
+![图片](images/tutorials/item-fields-and-methods/17.gif)
 
 *这里是弹幕慢了，不是我卡了*
 
@@ -504,9 +504,9 @@ public override void ModifyWeaponDamage(Player player, ref StatModifier damage)
 
 不止简单的修改伤害和速度，我们还能在这里做到更多
 
-![图片](images/tutorials/b2afc9094b2c7d73b344e7c2.png)
+![图片](images/tutorials/item-fields-and-methods/18.png)
 
-![图片](images/tutorials/4d350837893d69d2e4786bc7.gif)
+![图片](images/tutorials/item-fields-and-methods/19.gif)
 
 
 
@@ -535,7 +535,7 @@ public override void ModifyShootStats(Player player, ref Vector2 position, ref V
 
 ### **5 Shoot** **（**发射逻辑**）**
 
-![图片](images/tutorials/2009dc6049da9dbe205d2b9f.png)
+![图片](images/tutorials/item-fields-and-methods/20.png)
 
 **它为我们提供了7个参数Player（玩家角色）**
 
@@ -551,11 +551,11 @@ public override void ModifyShootStats(Player player, ref Vector2 position, ref V
 
 **EntitySource\_ItemUse\_WithAmmo（生成源）**给我们使用。这是为什么呢？因为在这个方法里我们不直接修改发射前的伤害了。 我们直接来定义发射时的逻辑。
 
-![图片](images/tutorials/e24e337254531ad5b16311d0.png)
+![图片](images/tutorials/item-fields-and-methods/21.png)
 
 先把**ModifyShootStats**注释了，防止它影响我们的弹幕发射
 
-![图片](images/tutorials/e3791334f59a39b2db648d88.png)
+![图片](images/tutorials/item-fields-and-methods/22.png)
 
 ```csharp
 public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
@@ -589,7 +589,7 @@ public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, 
 
 然后我们进入游戏：
 
-![图片](images/tutorials/c2cd93a0db4b27221d38db2c.gif)
+![图片](images/tutorials/item-fields-and-methods/23.gif)
 
 
 
@@ -597,7 +597,7 @@ public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, 
 
 这个方法能做的还不止这些，我们还可以把武器变得和星怒一样，让发射的弹幕从天空中落下。
 
-![图片](images/tutorials/e5b6428d791bdbc433af343e.png)
+![图片](images/tutorials/item-fields-and-methods/24.png)
 
 ```csharp
 // 获取鼠标在游戏世界里的坐标（这是我们弹幕的默认移动目标）
@@ -617,7 +617,7 @@ velocity = dirToMouse.SafeNormalize(Vector2.Zero) * 12f;
 
 把这段代码塞到我们之前弄的散弹发射弹幕之上，然后我们进入游戏。
 
-![图片](images/tutorials/2d3099fecad67df0307a8a6d.gif)
+![图片](images/tutorials/item-fields-and-methods/25.gif)
 
 ~~谁家代达罗斯风暴枪~~
 
@@ -665,7 +665,7 @@ public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, 
 
 ### **6 HoldoutOffset（物品偏移）**
 
-![图片](images/tutorials/61098e99e5415b621c2bba8d.png)
+![图片](images/tutorials/item-fields-and-methods/26.png)
 
 **它为我们提供了0个参数**
 
@@ -679,15 +679,15 @@ public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, 
 
 我们先看看原本的武器使用位置。
 
-![图片](images/tutorials/1b71d1342717641e0d87e623.png)
+![图片](images/tutorials/item-fields-and-methods/27.png)
 
 
 
 然后我们在这个方法里返回 **return new Vector2(5f,-5f);** 
 
-![图片](images/tutorials/f14d4f565e4dbc0ea291b07f.png)
+![图片](images/tutorials/item-fields-and-methods/28.png)
 
-![图片](images/tutorials/4a8c82dd82b88a30e949a497.png)
+![图片](images/tutorials/item-fields-and-methods/29.png)
 
 ~~好，可以看到，原本看起来正常的武器被我们弄得好奇怪（）~~
 
@@ -697,7 +697,7 @@ public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, 
 
 ### **7 OnHitNPC（**近战挥砍命中**）**
 
-![图片](images/tutorials/4c58f194e86c5aef77e216c0.png)
+![图片](images/tutorials/item-fields-and-methods/30.png)
 
 **它提供4个参数Player（玩家角色）NPC（被打中的NPC）**
 
@@ -726,7 +726,7 @@ public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int da
 
 然后我们进入游戏：
 
-![图片](images/tutorials/e9b6a65c31f1cddb9c542714.gif)
+![图片](images/tutorials/item-fields-and-methods/31.gif)
 
 ~~woc，我之前瞎填的Item.damage = 114514;忘改了（）~~
 
@@ -734,7 +734,7 @@ public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int da
 
 别慌，我们把伤害改回50。
 
-![图片](images/tutorials/f3a4a3829faf9e14e419b21e.gif)
+![图片](images/tutorials/item-fields-and-methods/32.gif)
 
 ~~暴击率感人（~~
 
@@ -748,7 +748,7 @@ public override void OnHitNPC(Player player, NPC target, NPC.HitInfo hit, int da
 
 
 
-![图片](images/tutorials/3779d6eac3b7a5a0edf60686.gif)
+![图片](images/tutorials/item-fields-and-methods/33.gif)
 
 （本来想留个**无敌炫酷转转剑**的）
 

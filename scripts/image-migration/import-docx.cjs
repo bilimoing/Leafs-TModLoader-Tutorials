@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const cp = require('node:child_process');
 const path = require('node:path');
-const crypto = require('node:crypto');
+const { createImageStore } = require('./image-store.cjs');
 
 const root = process.cwd();
 const defaultSource = 'C:/Users/32387/Downloads';
@@ -105,8 +105,7 @@ const baseName = path.basename(docx, path.extname(docx));
 const title = titleArg || baseName;
 const markdownPath = path.resolve(root, mdArg || `Pages/MD/${title}.md`);
 const layoutPath = path.resolve(root, 'Services/image-layout.json');
-const outputDir = path.resolve(root, 'wwwroot/images/tutorials');
-fs.mkdirSync(outputDir, { recursive: true });
+const saveImage = createImageStore(root);
 
 let markdown = fs.existsSync(markdownPath) ? fs.readFileSync(markdownPath, 'utf8') : '';
 if (!markdown) {
@@ -180,13 +179,12 @@ for (let imageIndex = 0; imageIndex < images.length; imageIndex++) {
 
 const replacements = [];
 const layouts = [];
+const oldUrls = oldRefs.map(ref => ref.url);
 for (const assignment of assignments) {
   const image = images[assignment.imageIndex];
   const bytes = readZipEntry(image.target, true);
   const extension = path.extname(image.target).toLowerCase() || '.png';
-  const filename = `${crypto.createHash('sha256').update(bytes).digest('hex').slice(0, 24)}${extension}`;
-  fs.writeFileSync(path.join(outputDir, filename), bytes);
-  const localUrl = `images/tutorials/${filename}`;
+  const localUrl = saveImage(path.basename(markdownPath, '.md'), (assignment.refIndex < 0 ? assignment.imageIndex : assignment.refIndex) + 1, bytes, extension, oldUrls);
   if (assignment.refIndex >= 0) {
     const ref = oldRefs[assignment.refIndex];
     replacements.push({ start: ref.index, end: ref.index + ref.whole.length, value: `![${ref.alt || `教程配图 ${assignment.imageIndex + 1}`}](${localUrl})` });

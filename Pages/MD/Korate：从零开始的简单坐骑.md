@@ -10,7 +10,7 @@
 
 资料，于是自己摸了源码后，来教大火简单写个坐骑。
 
-![图片](images/tutorials/734660ec3c4f99c0a51c03dd.jpeg)
+![图片](images/tutorials/simple-mount/01.jpeg)
 
 ---
 
@@ -32,10 +32,10 @@
 
 ### 贴图：
 
-|![图片](images/tutorials/1b002483433c6ed2dba4f7e6.png)|![图片](images/tutorials/30346226142cbb6749894bf0.png)|
+|![图片](images/tutorials/simple-mount/02.png)|![图片](images/tutorials/simple-mount/03.png)|
 |---|---|
 
-|![图片](images/tutorials/f64cfb458bdca9023ea42aa1.png)|![图片](images/tutorials/f64cfb458bdca9023ea42aa1.png)|![图片](images/tutorials/d8269d79012f6afd08f2b371.png)|
+|![图片](images/tutorials/simple-mount/04.png)|![图片](images/tutorials/simple-mount/04.png)|![图片](images/tutorials/simple-mount/06.png)|
 |---|---|---|
 
 ### 代码：
@@ -268,7 +268,7 @@ MountData.runningFrameStart = 0;  // 从第 0 帧开始
 
   那么如何写一个自♂由的坐骑呢？
 
-  ![图片](images/tutorials/d9e4ef3fc93f34a78273a8bc.jpeg)
+  ![图片](images/tutorials/simple-mount/07.jpeg)
 
   ---
 
@@ -364,7 +364,7 @@ public override void Update(Player player, ref int buffIndex)
 
 
 
-![图片](images/tutorials/c8ceeb17583c9803c72f26d1.gif)
+![图片](images/tutorials/simple-mount/08.gif)
 
 好的，寄，下次见
 

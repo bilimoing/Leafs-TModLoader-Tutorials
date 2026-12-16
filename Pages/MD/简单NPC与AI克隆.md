@@ -56,15 +56,15 @@
 
 ## 1创建 NPC 类
 
-![图片](images/tutorials/fedaf83057bd1a1598efb83c.png)
+![图片](images/tutorials/simple-npc-and-ai-cloning/01.png)
 
 在创建**NPC**之前，我们需要在我们的**Content**文件夹下新建一个文件夹，并且起名为**NPCs**，然后在这个文件夹内新建一个**cs文件**，随便起一个名字（我这里使用**DemoNPC**你们随意）作为文件名。
 
-![图片](images/tutorials/01bc194d178906a6f0d76386.png)
+![图片](images/tutorials/simple-npc-and-ai-cloning/02.png)
 
 当然，**NPC**也需要一张贴图来显示游戏里的形象，如果你没有准备贴图也没关系，教程这边给大家提供了一张僵尸（也许是）的贴图，大家可以下载使用。
 
-![图片](images/tutorials/8041333710bd5864aa670fa9.png)
+![图片](images/tutorials/simple-npc-and-ai-cloning/03.png)
 
 我们将教**NPC**贴图放入其中，并保证**图片名，类名，文件名**一致。而后我们创建一个 **NPC**，
 
@@ -316,7 +316,7 @@ AnimationType = NPCID.SlimedZombie; // 史莱姆僵尸
 
 用hero之类的模组生成我们的npc：
 
-![图片](images/tutorials/687bd31a6be302fcbcecf811.gif)
+![图片](images/tutorials/simple-npc-and-ai-cloning/04.gif)
 
 ~~*怪怪的*~~
 
@@ -516,7 +516,7 @@ Main里还有一大堆的世界判定
 
 当然这些还不够，在Wiki里有一张图：
 
-![图片](images/tutorials/9b426c4418818a30a08cf115.png)
+![图片](images/tutorials/simple-npc-and-ai-cloning/05.png)
 
 如果我们要让怪物在太空生成，该怎么办呢？
 

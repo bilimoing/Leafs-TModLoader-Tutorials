@@ -18,7 +18,7 @@
 
 我们来看看要把一张图片绘制到屏幕上会进行哪些操作，这里我引用了一下OpenGL的渲染管线，XNA的渲染管线不会有太大区别
 
-![图片](images/tutorials/3e268491b5737d735a2d46a4.png)
+![图片](images/tutorials/shader-introduction/01.png)
 
 在真正把一个图像渲染到你的屏幕上之前，显卡都会经过这几个步骤
 
@@ -58,15 +58,15 @@
 
    那么它可以用来做什么呢？比如黑白电视，
 
-   ![图片](images/tutorials/0e1e076a5a7b1ae333faf40a.jpeg)
+   ![图片](images/tutorials/shader-introduction/02.jpeg)
 
    比如局部放大（可以用来做空气扭曲效果）
 
-   ![图片](images/tutorials/37f8dd239fe7961787beaf44.png)
+   ![图片](images/tutorials/shader-introduction/03.png)
 
    或者高斯模糊效果：
 
-   ![图片](images/tutorials/509b63bbf2b3c899847395ff.jpeg)
+   ![图片](images/tutorials/shader-introduction/04.jpeg)
 
    接下来我就会详细介绍一下XNA里面的Shader实现，以及我们怎么通过TML以及原版的功能实现一个着色器。
 
@@ -80,17 +80,17 @@
 
 
 
-![图片](images/tutorials/a9ed5c6548b63184a26040fb.png)
+![图片](images/tutorials/shader-introduction/05.png)
 
-![图片](images/tutorials/1d7aa3d73c0f4d1240843977.png)
+![图片](images/tutorials/shader-introduction/06.png)
 
 运行成功
 
-![图片](images/tutorials/eb43bb21a70f51ba96e26330.png)
+![图片](images/tutorials/shader-introduction/07.png)
 
 如果在编译中途报错，可以查看文件夹内的EasyXnb\_Log来查找错误信息。
 
-![图片](images/tutorials/3c86fc76302aa47559cf105c.png)
+![图片](images/tutorials/shader-introduction/08.png)
 
 运行一切正常的话，就能看到xnb文件出现在我们文件的下方。编译出来的xnb文件直接放在模组文件夹里面即可，最好单开一个文件夹，不要直接丢在主文件夹里。
 
@@ -104,7 +104,7 @@
 
 ### **编写着色器**
 
-![图片](images/tutorials/79164b1a37731a9284b5b2d9.gif)
+![图片](images/tutorials/shader-introduction/09.gif)
 
 上图就是我们想要的效果，让所有NPC的贴图都变成灰白的，如果配上眩晕就可以造成类似石化NPC的效果。
 
@@ -139,9 +139,9 @@ HLSL里面的颜色信息都是 ***1\~0**  *范围内的浮点数，对应就是
 
 值得一提的就是，这些向量做**切片操作（Slicing）**都相当轻松，假设我们有个四维向量`x`，我们可以通过`x.rgb`来得到一个三维向量，存储它的前三个浮点数信息。也可以用`x.rga`来得到一个三位向量，只不过这次是第一二四个浮点数的信息。此外，我们还可以用`x.xyz`来达到和`x.rgb`相同的效果。你甚至还可以做到更多，比如下标访问，甚至`x.aaaa`获取一个四维向量，四个值全都是第一个位置的值。我经常滥用这个特性，爱死它了。
 
-![图片](images/tutorials/6d46f8388f17e7fda6a43867.png)
+![图片](images/tutorials/shader-introduction/10.png)
 
-![图片](images/tutorials/25df80a8da8c07d36673ff0a.png)
+![图片](images/tutorials/shader-introduction/11.png)
 
 `float2 coords : TEXCOORD0`里面的`TEXCOORD0`代表的意思就是这个参数是图像的坐标，`TEXCOORD0`是着色器的**语义（Semantics）**当它与参数绑定在一起的时候，就给这个输入参数赋予了语义所代表的信息，传参的时候就会把坐标传给这个值。比如`COLOR0, COLOR1`就是绑定了颜色信息， `DEPTH0`就是深度信息，具体可以去[官方文档](https://docs.microsoft.com/en-us/windows/win32/direct3dhlsl/dx-graphics-hlsl-semantics)查看。当输出绑定了颜色信息，那么XNA就会把这个信息解释为像素点的颜色。
 
@@ -165,27 +165,27 @@ HLSL里面的颜色信息都是 ***1\~0**  *范围内的浮点数，对应就是
 
 到这里，我们就写出了一个基本的着色器脚本，把它编译一下就能得到xnb文件。接下来我们要在TML里面加载以及使用这个着色器。
 
-![图片](images/tutorials/220b0c90a5815911dccd36bd.png)
+![图片](images/tutorials/shader-introduction/12.png)
 
 先右键新建一个文本文档，然后把后缀改成 `.fx`。`.fx` 是 HLSL 脚本使用的文件后缀。
 
 接着把代码粘贴进去，然后你就会发现....
 
-![图片](images/tutorials/13d57857e2c93c08e7f7ad17.png)
+![图片](images/tutorials/shader-introduction/13.png)
 
 *哇～好丑*
 
 这些代码在窗口内显示的全都是白色。对于习惯了编译器 ***花花绿绿 ***的我们来说，这样子看着实在难受。这是因为 Visual Studio 只能识别 `.cs` 文件以及一些常见格式，没有识别 `.fx` 文件的能力。那么，我们该怎么办呢？
 
-![图片](images/tutorials/9f88ee45e1faf1d8006f2e89.png)
+![图片](images/tutorials/shader-introduction/14.png)
 
 其实很简单，只需要在 VS 里装一个小小的扩展。，点击 **扩展 → 管理扩展**，打开扩展管理器。
 
-![图片](images/tutorials/4032c2561f058642751cabfc.png)
+![图片](images/tutorials/shader-introduction/15.png)
 
 然后在扩展管理器的搜索框里搜索 **HLSL**，弹出来的第一个扩展就是我们要的。点击安装。重新进入后，我们就会看到....
 
-![图片](images/tutorials/da4a30111f61141dcc4136c0.png)
+![图片](images/tutorials/shader-introduction/16.png)
 
 *（还是好丑）。*
 
@@ -261,11 +261,11 @@ public class TemplateGlobalNPC : GlobalNPC
 
 如果是 **`Additive`** 模式，那么绘制结果的颜色是 `Ca + Cb`，是一种非常暴力的混合方式，白色封顶，这样的效果会比较亮，而且感觉上会很透明，尤其适合技能特效方面的绘制。
 
-![图片](images/tutorials/0c20352209edf9371eb5bd2a.png)
+![图片](images/tutorials/shader-introduction/17.png)
 
 多个npc重合在一起就会发亮
 
-![图片](images/tutorials/2d68cf139b2a48634deae8c5.png)
+![图片](images/tutorials/shader-introduction/18.png)
 
 这是彩虹史莱姆还是史莱姆之母?
 
@@ -305,11 +305,11 @@ DemoMod.Rainbow.CurrentTechnique.Passes["Rainbow"].Apply();
 
 为了实现彩虹色的效果，我们需要用一种新的颜色生成方法。众所周知，颜色可以表示为RGB色，分别代表红绿蓝三色的强度。但是这种表示方法显然很难完成我们想要的彩虹色功能，否则我们需要好几次线性插值来生成颜色
 
-![图片](images/tutorials/22701ac932c6a53cec17394b.png)
+![图片](images/tutorials/shader-introduction/19.png)
 
 不过好在我们颜色的表示方法不止RGB，还有一种常用的方法叫做HSV/HSL表示法。 **HSV即色相、饱和度、明度（Hue, Saturation, Value）** 表示法，和我们熟悉的RGB色不同，仅用H就能表示主体颜色，其他两个值只是在主体颜色下变化。而H主要是以角度（弧度？）表示的，如下图所示，代表了一个圆外圈的颜色。
 
-![图片](images/tutorials/edb2b36b5c16e375b2922115.png)
+![图片](images/tutorials/shader-introduction/20.png)
 
 这样外圈的一层就是天然的彩虹色，我们只需要用一个线性插值绕着外面走一圈就是彩虹色贴图了。HSV转RGB也很简单：
 
@@ -359,7 +359,7 @@ pass Rainbow {
 
 于是我们就有两个横向动态彩虹色的NPC了。
 
-![图片](images/tutorials/35274a2f6173beae390b2f0a.gif)
+![图片](images/tutorials/shader-introduction/21.gif)
 
 如果是竖向应该怎么搞呢？斜的又怎么搞呢？提示：`coords.y` 和 `+`
 
@@ -426,7 +426,7 @@ DemoMod.Stroke.Parameters["uImageSize"].SetValue(TextureAssets.Npc[npc.type].Val
 
 那么得到图像尺寸以后，每一个像素的坐标值就很明确了，横向就是 `1/Width` 纵向就是 `1/Height`。然后我们就可以利用这一点找到周围像素的颜色，然后进行判定了：
 
-![图片](images/tutorials/9f57dd2a3fe805727db0fc0a.gif)
+![图片](images/tutorials/shader-introduction/22.gif)
 
 
 
@@ -474,7 +474,7 @@ technique Technique1
 
 但是我们把它丢到编译器里……
 
-![图片](images/tutorials/bf33e71d3970342c9cf0c941.png)
+![图片](images/tutorials/shader-introduction/23.png)
 
 哎，怎么报错了？看看EasyXnb\_Log里怎么说
 
@@ -654,7 +654,7 @@ ID3DXEffectCompiler: Compilation failed
 
   而且对于描边这种“大部分像素只需一次纹理读取、只有边缘少数像素需要多采样”的场景，ps\_3\_0 的动态分支优势非常明显，内部像素能直接跳过所有邻域采样，不用像ps\_2\_0 一样被迫绕弯。
 
-  ![图片](images/tutorials/0e16ed25b94fd8e9f15176c0.jpeg)
+  ![图片](images/tutorials/shader-introduction/24.jpeg)
 
   嗨嗨，虽然ps\_3\_0 十分强大，但ps\_2\_0也不是一无是处，ps\_2\_0 因为不支持真正的动态分支，编译器把分支展平成条件指令，避免了分支开销，处理时反而比 ps\_3\_0 的“真分支”更快。（这个更快指的是代码层面上的时间对比，现实层面没有任何区别）
 
@@ -729,23 +729,23 @@ ID3DXEffectCompiler: Compilation failed
 
 我们知道，普通的正态分布公式是
 
-![图片](images/tutorials/f1ab98ef0292107ce44e286a.png)
+![图片](images/tutorials/shader-introduction/25.png)
 
 其中 **`μ`** 是均值，**`σ2`** 是方差，它的图像大家想必在 *随机数生成入门*~~*（还没搬运）*~~ 已经看过了，但是这里主要还是要它的二维表示形式，设原点为0有二维方程：
 
-![图片](images/tutorials/63bd5d1f8ddc85cf144922ba.png)
+![图片](images/tutorials/shader-introduction/26.png)
 
 为什么这样的函数能造成模糊的效果呢？因为你的像素都加上了周围像素的值，所以他就会更像它的周围环境，人眼看上去，很多细节就被这种混合操作抹去了，自然就模糊了。但是为什么非要是正态分布比例？可能因为这样效果比较好，你当然可以试试均摊，这里给几张实例图，你们也可以在游戏里面自己体会一下。
 
-![图片](images/tutorials/800b773cab7271758d3e4230.jpeg)
+![图片](images/tutorials/shader-introduction/27.jpeg)
 
 原图
 
-![图片](images/tutorials/fd3edf994b9a202c5645b7fc.png)
+![图片](images/tutorials/shader-introduction/28.png)
 
 均摊模糊效果
 
-![图片](images/tutorials/a957ad4d75ba9e9c158f0819.png)
+![图片](images/tutorials/shader-introduction/29.png)
 
 高斯模糊效果
 
@@ -889,7 +889,7 @@ public class DemoModSystem : ModSystem
 
 然后编译加载进入游戏即可看到效果？并不可以，你一定会得到NullReference异常，因为泰拉瑞亚自带的`ScreenShaderData`给脚本传递了很多参数，如果你没有把这些参数填在脚本里面就会出错。我们可以通过源码看一下都有哪些参数要填：
 
-![图片](images/tutorials/56b2f16af9f1f124d7a26056.png)
+![图片](images/tutorials/shader-introduction/30.png)
 
 哦，那真的……
 
@@ -966,11 +966,11 @@ bool uMultiChunkScene;
 
 正常效果：
 
-![图片](images/tutorials/a463a39c1fb4e144cd6dbecb.gif)
+![图片](images/tutorials/shader-introduction/31.gif)
 
 开启shader效果：
 
-![图片](images/tutorials/436547f36c5d82f1ef5f8336.gif)
+![图片](images/tutorials/shader-introduction/32.gif)
 
 ---
 
@@ -980,7 +980,7 @@ bool uMultiChunkScene;
 
 听起来有点绕，我们上个图：
 
-![图片](images/tutorials/f0f9471f16c682e15e9e7ebe.png)
+![图片](images/tutorials/shader-introduction/33.png)
 
 原本只显示蓝色区域的那部分画面，现在被拉伸投射到了红色区域的范围里。
 
@@ -1022,11 +1022,11 @@ technique Technique1
 
 正常无shader
 
-![图片](images/tutorials/f7dd86cd073ba9c568713992.png)
+![图片](images/tutorials/shader-introduction/34.png)
 
 开启shader
 
-![图片](images/tutorials/07f363a5f3457c5e360354cb.png)
+![图片](images/tutorials/shader-introduction/35.png)
 
 
 
@@ -1034,7 +1034,7 @@ technique Technique1
 
 比如我们让这个向量里中心越近变化越大，做一个线性插值，会有一个很诡异的效果：
 
-![图片](images/tutorials/fa9a723e4c388d77abf6eaa3.png)
+![图片](images/tutorials/shader-introduction/36.png)
 
 我的肚子真是肥嘟嘟的\~
 
@@ -1046,7 +1046,7 @@ return tex2D(uImage0, pos + offset * dis * 0.8);
 
 或者限制放大的上限，让滤镜变得柔和一点
 
-![图片](images/tutorials/11bab50d8a8af62b6c3d7f2b.png)
+![图片](images/tutorials/shader-introduction/37.png)
 
 减肥成功了
 
@@ -1072,13 +1072,13 @@ return tex2D(uImage0, pos + offset * sin(5 * dis));
 
 如果你完全理解了之前的缩放算法，那么扭曲就变得极为简单了，只要你把之前的缩放向量变成旋转向量即可。要旋转一个二维向量有一个很好用的方法就是利用二维旋转矩阵：
 
-![图片](images/tutorials/090245921458136302d8874e.png)
+![图片](images/tutorials/shader-introduction/38.png)
 
 不过使用旋转矩阵的时候要注意，确保这个向量是从原点出发的，因为旋转是按照原点旋转的。我们的offset向量是从中心发射到各个向量的，所以是严格遵循这个条件的。
 
 让我们来测试一下，先将屏幕旋转90度
 
-![图片](images/tutorials/a170a8c632540f8beb7df74a.png)
+![图片](images/tutorials/shader-introduction/39.png)
 
 我再也不会肥嘟嘟了（）
 
@@ -1113,7 +1113,7 @@ technique Technique1
 
 然后我们把旋转的角度改一改，就有扭曲效果了：
 
-![图片](images/tutorials/983e7a30c15ee22f747e88e6.png)
+![图片](images/tutorials/shader-introduction/40.png)
 
 ```csharp
 
@@ -1162,7 +1162,7 @@ technique Technique1
 
 
 
-![图片](images/tutorials/6155a56fff58c420bf10c220.png)
+![图片](images/tutorials/shader-introduction/41.png)
 
 摸了。                
 
