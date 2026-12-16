@@ -48,9 +48,7 @@ button, .primary-button, .secondary-button, .site-header nav a { color: var(--te
 .site-header nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; }
 .site-header nav a, .music-toggle, .hero-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; }
 .site-header nav a, .music-toggle { font-size: 13px; }
-/* LinkButtonsInitializer uses frame (7, 0), and (7, 1) on hover; each cell has a 1px gutter. */
-.title-link-icon { width: 29px; height: 25px; background: url('../images/terraria/UI/tModLoaderTitleLinkButtons.png') -210px 0 no-repeat; image-rendering: pixelated; }
-.title-link:is(:hover,:focus-visible) .title-link-icon { background-position-y: -26px; }
+.github-icon { flex: none; }
 .header-search { display: flex; gap: 3px; align-items: center; flex: 1; min-width: 130px; max-width: 340px; }
 .search-box { flex: 1; min-width: 0; display: flex; align-items: center; padding: 1px 4px; }
 .search-box input { width: 100%; min-width: 0; padding: 4px; color: white; background: transparent; border: 0; }
