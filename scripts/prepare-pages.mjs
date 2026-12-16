@@ -15,7 +15,9 @@ fs.writeFileSync(path.join(output, '.nojekyll'), '');
 console.log('已配置 GitHub Pages 路径：' + base);
 
 const version=process.env.GITHUB_SHA?.slice(0,12)||Date.now().toString();
-let versioned=fs.readFileSync(entry,'utf8');
-for(const asset of ['js/image-viewer.js','js/page-transition.js','css/app.css','js/site.js','js/online-widget.js','js/comments.js','js/highlight.js','images/terraria/Item_9.png'])versioned=versioned.split(asset+String.fromCharCode(34)).join(asset+'?v='+version+String.fromCharCode(34));
+let versioned = html;
+// Version local styles, scripts, and images referenced by the entry page.
+versioned = versioned.replace(/\b(src|href)="((?:css|js|images|audio)\/[^"?]+)"/g,
+    (_, attribute, asset) => `${attribute}="${asset}?v=${version}"`);
 fs.writeFileSync(entry,versioned);
 fs.writeFileSync(path.join(output,'version.json'),JSON.stringify({version,builtAt:new Date().toISOString()}));

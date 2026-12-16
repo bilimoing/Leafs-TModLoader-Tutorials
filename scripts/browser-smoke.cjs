@@ -28,6 +28,13 @@ app.whenReady().then(() => {
     }
     try {
       await poll(false);
+      const layout = await win.webContents.executeJavaScript(`(() => {
+        const menu = document.querySelector('.home-menu').getBoundingClientRect();
+        const footer = document.querySelector('.site-footer');
+        return Math.abs((menu.left + menu.right - document.documentElement.clientWidth) / 2) < 2 &&
+          getComputedStyle(footer).position === 'fixed';
+      })()`);
+      if (!layout) throw new Error('教程首页未居中或底栏未固定');
       await win.webContents.executeJavaScript("document.querySelector('a[href=\"?article=教程前言\"]').click()");
       await poll(true);
       console.log('浏览器首页启动与教程切换通过');

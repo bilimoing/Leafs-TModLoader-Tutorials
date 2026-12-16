@@ -10,6 +10,7 @@
     <link rel="preload" id="webassembly" />
     <link rel="icon" href="images/terraria/Item_9.png" type="image/png" />
     <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/title-menu.css" />
     <link rel="stylesheet" href="叶子的TModLoader教程.styles.css" />
     <script src="js/site.js"></script>
     <script src="js/highlight.js" defer></script>
@@ -17,10 +18,14 @@
     <script src="js/online-widget.js" defer></script>
     <script src="js/comments.js" defer></script>
     <script src="js/image-viewer.js" defer></script>
+    <script src="js/title-menu.js" defer></script>
+    <script src="js/title-music.js" defer></script>
     <script type="importmap"></script>
 </head>
 <body>
-    <div class="world-backdrop" aria-hidden="true"></div>
+    <div class="title-menu-backdrop" aria-hidden="true"><canvas id="title-menu-scene"></canvas></div>
+    <audio id="title-menu-music" src="audio/title-menu/music-50.mp3" preload="none" loop></audio>
+    <span id="title-menu-music-status" class="title-menu-sr-only" role="status"></span>
     <div id="app">
         <div class="loading-screen game-panel" role="status">
             <span class="item-slot"><img src="images/terraria/Item_9.png" alt="" /></span>

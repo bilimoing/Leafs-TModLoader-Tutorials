@@ -1,74 +1,49 @@
 :root {
     color-scheme: dark;
     --sky: #5279ac;
-    --panel: #2b3865;
-    --deep: #21294e;
     --text: #fff9ef;
     --muted: #d6def1;
     --gold: #ffe18a;
     --line: #a0afe34d;
     --header-height: 76px;
-    --panel-border: url('../images/terraria/UI/PanelBorder.png');
-    --panel-shape: url('../images/terraria/UI/PanelBackground.png');
-    --inset-texture: url('../images/terraria/UI/InnerPanelBackground.png');
+    --footer-height: 58px;
+    --panel-texture: url('../images/terraria/UI/Panel_Default.png');
     --slot: url('../images/terraria/Inventory_Back.png');
-    --landscape: url('../images/terraria/Background_10.png');
-    --cloud: url('../images/terraria/Cloud_0.png');
     --celestial: url('../images/terraria/Sun.png');
-    --celestial-size: 104px;
     --celestial-sprite-size: 100% auto;
 }
 html[data-theme='dark'] {
     --sky: #161d3e;
-    --panel: #202a50;
-    --deep: #141c37;
     --celestial: url('../images/terraria/Moon_0.png');
-    --celestial-size: 64px;
     --celestial-sprite-size: 100% 800%;
-    --cloud: none;
 }
 * { box-sizing: border-box; }
-html { scroll-padding-top: calc(var(--measured-header-height, var(--header-height)) + 20px); }
+html { scroll-padding: calc(var(--measured-header-height, var(--header-height)) + 20px) 0 var(--measured-footer-height, var(--footer-height)); }
 body { margin: 0; background: var(--sky); color: var(--text); font: 15px/1.65 'Segoe UI', 'Microsoft YaHei', sans-serif; }
-#app { position: relative; min-height: 100dvh; display: flex; flex-direction: column; }
-.world-backdrop { position: fixed; inset: 0; pointer-events: none; overflow: hidden; image-rendering: pixelated; }
-.world-backdrop::before, .world-backdrop::after { content: ''; position: absolute; }
-.world-backdrop::before {
-    inset: 0;
-    background: var(--landscape) repeat-x center bottom / auto clamp(200px, 46vh, 540px), var(--cloud) no-repeat 16% 19% / 180px auto, url('../images/terraria/Background_0.png') repeat-x center / auto 100%;
-}
-html[data-theme='dark'] .world-backdrop::before { filter: brightness(.43) saturate(.75); }
-.world-backdrop::after {
-    top: calc(var(--measured-header-height, var(--header-height)) + 24px); right: clamp(18px, 8vw, 140px);
-    width: var(--celestial-size); aspect-ratio: 1;
-    background: var(--celestial) no-repeat top center / var(--celestial-sprite-size);
-}
+#app { position: relative; min-height: 100dvh; padding-bottom: var(--measured-footer-height, var(--footer-height)); display: flex; flex-direction: column; }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--gold); }
 button, input { font: inherit; }
-button { cursor: pointer; }
+button { appearance: none; background: transparent; cursor: pointer; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 h1, h2, h3, p { margin-top: 0; }
 h1 { line-height: 1.25; overflow-wrap: anywhere; }
 
-/* Terraria draws these original sprites as nine-slice panels. */
-.game-panel, .site-header, .site-footer, .site-header nav a, button, .primary-button, .secondary-button,
+/* Terraria UIPanel: 12px / 4px / 12px, color-multiplied before composition. */
+.game-panel, .site-header, .site-footer, button, .primary-button, .secondary-button,
 .article-pagination a, .search-box, .image-viewer, .website-data, .not-found, .page-message, .search-summary {
-    border: 6px solid transparent;
-    border-image: var(--panel-border) 8 / 8px stretch;
-    background-color: var(--panel);
-    background-clip: padding-box;
+    border: 4px solid transparent;
+    border-image: var(--panel-texture) 12 fill / 10px stretch;
 }
-.hero, .loading-screen { position: relative; isolation: isolate; }
-.hero::before, .loading-screen::before {
-    content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    border: 8px solid transparent;
-    border-image: var(--panel-shape) 8 fill stretch;
-    opacity: .07;
+.site-header, .site-footer, .reader-directory, .image-viewer, .article-column {
+    --panel-texture: url('../images/terraria/UI/Panel_Hover.png');
 }
 button, .primary-button, .secondary-button, .site-header nav a { color: var(--text); padding: 3px 9px; }
-button:hover, .primary-button:hover, .secondary-button:hover, .site-header nav a:hover, .article-pagination a:hover {
-    color: var(--gold); background-color: #424e84;
+.site-header nav a { font-weight: 700; text-shadow: 1px 2px #000; }
+:is(button, .primary-button, .secondary-button, .article-pagination a):hover,
+[data-music-toggle][aria-pressed='true'] {
+    --panel-texture: url('../images/terraria/UI/Panel_Hover.png');
+    color: var(--gold);
 }
 .sprite, .item-slot img { image-rendering: pixelated; object-fit: contain; }
 .sprite { width: 19px; height: 19px; flex: none; vertical-align: middle; }
@@ -85,26 +60,40 @@ button:hover, .primary-button:hover, .secondary-button:hover, .site-header nav a
 .site-header nav a, .theme-toggle, .hero-actions a { display: inline-flex; align-items: center; justify-content: center; gap: 5px; white-space: nowrap; }
 .site-header nav a, .theme-toggle { font-size: 13px; }
 .theme-sprite { width: 17px; height: 17px; background: var(--celestial) no-repeat top / var(--celestial-sprite-size); image-rendering: pixelated; }
-.search-box { display: flex; align-items: center; gap: 8px; padding: 1px 8px; background: var(--deep) var(--inset-texture) center / 100% 100%; }
-.header-search { flex: 1; min-width: 130px; max-width: 340px; }
-.search-box input { width: 100%; min-width: 0; padding: 5px 0; color: var(--text); background: transparent; border: 0; }
-.search-box input::placeholder { color: var(--muted); opacity: 1; }
-.search-box kbd { color: var(--muted); border: 1px solid var(--line); padding: 0 5px; }
-.site-footer { margin-top: auto; padding: 10px clamp(8px, 3vw, 36px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; color: var(--muted); font-size: 12px; }
+.header-search { display: flex; gap: 3px; align-items: center; flex: 1; min-width: 130px; max-width: 340px; }
+.search-box { --panel-texture: url('../images/terraria/UI/Panel_Search.png'); flex: 1; min-width: 0; display: flex; align-items: center; padding: 1px 4px; }
+.search-box input { width: 100%; min-width: 0; padding: 4px; color: white; background: transparent; border: 0; }
+.search-box input::placeholder { color: #a4a4a4; opacity: 1; }
+.search-box input::-webkit-search-cancel-button { display: none; }
+.search-trigger, .search-clear { flex: none; padding: 0; border: 0; image-rendering: pixelated; }
+.search-trigger { width: 36px; height: 36px; background: url('../images/terraria/UI/Bestiary/Button_Search.png') center / contain no-repeat; }
+.search-trigger:is(:hover,:focus-visible) { background-image: url('../images/terraria/UI/Bestiary/Button_Search_Border.png'), url('../images/terraria/UI/Bestiary/Button_Search.png'); }
+.search-clear img { display: block; width: 24px; height: 24px; }
+.site-footer {
+    position: fixed; inset: auto 0 0; z-index: 31;
+    padding: 5px clamp(8px, 3vw, 36px) calc(5px + env(safe-area-inset-bottom));
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 3px 14px; color: var(--muted); font-size: 12px;
+}
 .online-counter, #online-widget { display: inline-flex; align-items: center; gap: 6px; }
 #online-widget img { vertical-align: middle; max-width: 100%; }
 
 .reader-shell { width: min(1160px, 100%); margin: 0 auto; flex: 1; }
 .main-content { padding: clamp(24px, 5vw, 64px) clamp(10px, 3vw, 36px); }
-.hero { max-width: 760px; padding: clamp(20px, 5vw, 58px); }
-.hero-items { display: flex; gap: 5px; margin-bottom: 23px; }
+.home-content {
+    min-height: calc(100dvh - var(--measured-header-height, var(--header-height)) - var(--measured-footer-height, var(--footer-height)));
+    display: grid; place-items: center; padding-block: clamp(16px, 4vh, 42px);
+}
+.home-menu { width: min(100%, 760px); }
+.hero { max-width: 760px; margin-inline: auto; text-align: center; padding: clamp(20px, 5vw, 58px); }
+.hero-items { display: flex; justify-content: center; gap: 5px; margin-bottom: 23px; }
 .hero h1 { font-size: clamp(30px, 6vw, 66px); margin-bottom: 18px; text-shadow: 2px 3px #151c3b; }
 .hero h1 span, .hero-stats strong, .eyebrow, .article-pagination small { color: var(--gold); }
 .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .08em; margin-bottom: 10px; }
 .hero p { color: var(--muted); }
-.hero-actions, .hero-stats { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+.hero-actions, .hero-stats { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px 16px; }
 .hero-stats { margin-top: 20px; padding-top: 16px; border-top: 1px solid var(--line); }
-.version-notice { max-width: 760px; margin-top: 12px; padding: 10px 14px; color: var(--muted); }
+.version-notice { max-width: 760px; margin: 12px auto 0; padding: 10px 14px; text-align: center; color: var(--muted); }
 .search-summary, .page-message, .search-results { padding: clamp(12px, 3vw, 27px); margin-bottom: 12px; }
 .search-results a { display: block; padding: 12px 8px; border-bottom: 1px solid var(--line); }
 .search-results a:last-child { border-bottom: 0; }
@@ -113,7 +102,7 @@ button:hover, .primary-button:hover, .secondary-button:hover, .site-header nav a
 
 .directory-toggle { position: fixed; top: calc(var(--measured-header-height, var(--header-height)) + 8px); left: 10px; z-index: 26; font-size: 13px; }
 .reader-directory {
-    position: fixed; inset: calc(var(--measured-header-height, var(--header-height)) + 50px) auto 14px 8px; z-index: 25;
+    position: fixed; inset: calc(var(--measured-header-height, var(--header-height)) + 50px) auto calc(var(--measured-footer-height, var(--footer-height)) + 10px) 8px; z-index: 25;
     width: min(255px, 87vw); overflow: auto; overscroll-behavior: contain;
     transition: transform .2s ease, visibility .2s;
 }
@@ -126,9 +115,6 @@ button:hover, .primary-button:hover, .secondary-button:hover, .site-header nav a
 .heading-tree .heading-tree { border-left: 1px solid var(--line); }
 .heading-tree .heading-jump { padding: 5px; text-align: left; word-break: break-word; border: 0; background: transparent; font-size: 13px; }
 .heading-tree .heading-jump:hover { color: var(--gold); }
-@media (min-width: 1220px) {
-    .reader-shell:has(.reader-directory) .article-column { transform: translateX(70px); }
-}
 .article-column { max-width: 850px; margin: 0 auto; padding: clamp(15px, 4vw, 42px); }
 .article-header { border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 22px; }
 .article-header h1 { font-size: clamp(26px, 4.8vw, 42px); margin-bottom: 8px; }
@@ -140,9 +126,9 @@ button:hover, .primary-button:hover, .secondary-button:hover, .site-header nav a
 .markdown a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
 .markdown img { max-width: 100%; height: auto; vertical-align: middle; cursor: zoom-in; }
 .markdown img.image-failed { padding: 8px; border: 1px dashed var(--line); cursor: auto; }
-.markdown blockquote, .reading-help { margin: 18px 0; padding: 10px 15px; border-left: 3px solid var(--gold); background: var(--deep); }
+.markdown blockquote, .reading-help { margin: 18px 0; padding: 10px 15px; border-left: 3px solid var(--gold); background: #232853; }
 .markdown blockquote p:last-child { margin-bottom: 0; }
-.markdown code { font: .9em Consolas, 'Cascadia Code', monospace; background: var(--deep); padding: .15em .3em; }
+.markdown code { font: .9em Consolas, 'Cascadia Code', monospace; background: #232853; padding: .15em .3em; }
 .markdown pre { position: relative; padding: 42px 14px 14px; overflow: auto; background: #131a31; color: #eef1fc; line-height: 1.6; tab-size: 4; }
 .markdown pre code { background: none; padding: 0; white-space: pre; }
 .copy-code { position: absolute; top: 4px; right: 4px; padding: 0 5px; font-size: 12px; }
@@ -155,7 +141,7 @@ button:hover, .primary-button:hover, .secondary-button:hover, .site-header nav a
 .hljs-title, .hljs-type, .hljs-built_in { color: #83efdf; }
 .hljs-title.function_, .hljs-meta { color: #ffe69a; }
 .article-pagination { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; }
-.article-pagination a { flex: 1 1 190px; padding: 5px 8px; background-color: var(--deep); overflow-wrap: anywhere; }
+.article-pagination a { flex: 1 1 190px; padding: 5px 8px; overflow-wrap: anywhere; }
 .article-pagination a:last-child:not(:only-child) { text-align: right; }
 .article-pagination small { display: block; }
 .article-pagination .sprite { margin: 0 4px; }
@@ -193,7 +179,7 @@ button:hover, .primary-button:hover, .secondary-button:hover, .site-header nav a
     .brand .item-slot { width: 35px; height: 35px; }
     .site-header nav { justify-content: center; gap: 2px; }
     .site-header nav a, .theme-toggle { font-size: 12px; padding: 1px 4px; }
-    .site-header nav a .sprite, .search-box kbd { display: none; }
+    .site-header nav a .sprite, .site-footer > span:first-child { display: none; }
     .hero h1 br, .hero p br { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {

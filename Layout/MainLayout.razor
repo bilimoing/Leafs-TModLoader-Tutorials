@@ -1,5 +1,6 @@
 @using 叶子的TModLoader教程.Services
 @inherits LayoutComponentBase
+@implements IDisposable
 @inject IJSRuntime JS
 @inject SearchState Search
 
@@ -8,11 +9,15 @@
         <span class="item-slot"><img src="images/terraria/Item_9.png" alt="" /></span>
         <span>叶子的 <strong>tModLoader</strong> 教程</span>
     </a>
-    <label class="header-search search-box">
-        <img class="sprite" src="images/terraria/Item_109.png" alt="" />
-        <input type="search" aria-label="搜索教程全文" placeholder="搜索教程、函数、关键词…" @bind="Search.Query" @bind:event="oninput" />
-        <kbd>/</kbd>
-    </label>
+    <div class="header-search" role="search" @oncontextmenu="ClearSearch" @oncontextmenu:preventDefault>
+        <button type="button" class="search-trigger" aria-label="输入搜索词" @onclick="FocusSearch"></button>
+        <div class="search-box">
+            <input @ref="searchInput" type="search" aria-label="搜索教程全文" placeholder="搜索…" maxlength="50" @bind="Search.Query" @bind:event="oninput" />
+            <button type="button" class="search-clear" aria-label="清空搜索" @onclick="ClearSearch">
+                <img src="images/terraria/UI/SearchCancel.png" alt="" />
+            </button>
+        </div>
+    </div>
     <nav aria-label="主导航">
         <a href="."><img class="sprite" src="images/terraria/Item_17.png" alt="" />教程首页</a>
         <a href="?article=主页"><img class="sprite" src="images/terraria/Item_48.png" alt="" />资源与索引</a>
@@ -30,15 +35,23 @@
     <span>叶子的 tModLoader 教程</span>
     <span>.NET 10 / TML 1.4.5 · QQ 群：921853970</span>
     <span class="online-counter">当前在线 <span id="online-widget" aria-label="WHO’S AMUNG.US 在线访客计数"></span></span>
+    <button type="button" data-music-toggle aria-pressed="false">背景音乐</button>
 </footer>
 
 @code {
+    private ElementReference searchInput;
+
+    protected override void OnInitialized() => Search.Changed += OnSearchChanged;
+    private void OnSearchChanged() => _ = InvokeAsync(StateHasChanged);
+    public void Dispose() => Search.Changed -= OnSearchChanged;
+    private async Task FocusSearch() => await searchInput.FocusAsync();
+    private void ClearSearch() => Search.Query = string.Empty;
     private async Task ToggleTheme() => await JS.InvokeVoidAsync("tutorialSite.toggleTheme");
 
     protected override async Task OnAfterRenderAsync(bool firstRender)
     {
         if (!firstRender) return;
-        await JS.InvokeVoidAsync("tutorialSite.observeHeader");
+        await JS.InvokeVoidAsync("tutorialSite.observeChrome");
         await JS.InvokeVoidAsync("tutorialSite.startOnlineWidget");
     }
 }
